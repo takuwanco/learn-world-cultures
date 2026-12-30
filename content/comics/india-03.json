@@ -1,0 +1,156 @@
+{
+  "chapter": "india-03",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・休憩室",
+      "scene": "青山がミーラとジョエルに、歓迎ランチの案を見せる。",
+      "expression": "青山はわくわく。二人は耳を傾ける。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "ミーラさんの歓迎ランチ、駅前のお店はどうかな。食べられないものはありますか？"
+        }
+      ],
+      "prompt": "Three colleagues gathered at a small wooden table by a big window in bright modern Tokyo office lounge. Friendly Mio on left in cobalt blue jacket, short brown bob, speaks to Meera in embroidered yellow in center and Joel in teal at right. All at ease. A menu with food photos ONLY lies flat on desk. Chest-up candid group, hands below the edge.",
+      "image": "comics/india-03/1.webp",
+      "alt": "青山がミーラとジョエルに、歓迎ランチの案を見せる。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "休憩室",
+      "scene": "ミーラが自分の食事について伝える。",
+      "expression": "ミーラは安心した様子で穏やかに話す。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "私は肉と魚、それに卵も食べません。だしも気になるので、材料が分かると助かります。"
+        }
+      ],
+      "prompt": "Close-up three-quarter view of Meera, long single braid at front, marigold shirt, round gold hoops, speaking calmly and confidently, eyebrows lifted, looking to the left at a sliver of Mio's blue shoulder. Soft Tokyo office greenery behind her. No hands in frame.",
+      "image": "comics/india-03/2.webp",
+      "alt": "ミーラが自分の食事について伝える。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "休憩室の窓辺",
+      "scene": "ミーラの隣のジョエルが、魚料理を思い出してにっこりと笑う。",
+      "expression": "ジョエルはうれしそう。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "僕は魚も食べますよ。実家に帰ったら、まず父のフィッシュモイリーです。"
+        },
+        {
+          "by": "mio",
+          "text": "どんな料理なんですか？"
+        }
+      ],
+      "prompt": "Reverse shot, Joel with curly hair and short beard, deep teal shirt, smiling with enthusiasm as he speaks to his colleagues leftward. Bright large window of modern Japanese office lounge in background, a hint of Meera in yellow at left.",
+      "image": "comics/india-03/3.webp",
+      "alt": "ミーラの隣のジョエルが、魚料理を思い出してにっこりと笑う。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "ジョエルの思い出・コーチの実家",
+      "scene": "魚を煮込んだ淡い黄色の料理に白いご飯が添えてある。",
+      "expression": "湯気と色で故郷の味を伝える。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "うちでは、魚をココナツミルクで煮ます。父はしょうがをどっさり入れるんです。"
+        }
+      ],
+      "prompt": "The vivid food memory fills the picture: gourmet close-up of homestyle Kerala fish moilee. White fish steaks visible in a creamy pale-yellow coconut milk curry dotted with sliced ginger, green curry leaves and one tomato wedge in a dark earthenware bowl. Heap of white rice on a side plate, wooden table in Kerala home, blurred lush green palm leaves outside. No people or hands.",
+      "image": "comics/india-03/4.webp",
+      "alt": "魚を煮込んだ淡い黄色の料理に白いご飯が添えてある。",
+      "status": "ready",
+      "evidence": [
+        "kerala.fish"
+      ]
+    },
+    {
+      "number": 5,
+      "place": "ランチの候補選び",
+      "scene": "二人が写真入りのメニューの野菜スープに目を留める。",
+      "expression": "青山は迷い、ミーラはじっと写真を見る。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "この野菜スープ、おいしそう。でも、だしのことは書いてないね。"
+        },
+        {
+          "by": "meera",
+          "text": "一緒にお店に聞いてみませんか？"
+        }
+      ],
+      "prompt": "Bright Tokyo office lounge, two women leaning forward to study a glossy open photo menu on the table. Mio with short chestnut bob, blue jacket at left looks puzzled, Meera with long braid golden blouse at right thoughtfully speaks. Low angle from table. Photo of vegetable soup on the menu, no text. No hands necessary.",
+      "image": "comics/india-03/5.webp",
+      "alt": "二人が写真入りのメニューの野菜スープに目を留める。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "店に電話したあと",
+      "scene": "青山がスマートフォンを手に、店に確認した材料をミーラに伝える。",
+      "expression": "青山はまじめな表情。ミーラは納得する。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "スープは鶏だしだそうです。豆の煮込みなら、豆と野菜、塩、オリーブ油だけ。"
+        },
+        {
+          "by": "meera",
+          "text": "それなら、豆の煮込みとご飯で。小鉢の材料も聞いてみますね。"
+        }
+      ],
+      "prompt": "Mio at right in blue blazer, chestnut bob and gold stud, just finished calling a restaurant, black mobile phone held upright with one natural hand just below her chin. She looks reassuringly toward Meera at left edge seen from behind in gold with black braid. Office kitchen shelves and round clock without numbers.",
+      "image": "comics/india-03/6.webp",
+      "alt": "青山がスマートフォンを手に、店に確認した材料をミーラに伝える。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "歓迎ランチ",
+      "scene": "ミーラの前には豆の煮込みとご飯、ジョエルの前には焼き魚。二人が料理に顔を近づける。",
+      "expression": "二人はほっとしてほほえむ。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "その豆、いい香りですね。"
+        },
+        {
+          "by": "meera",
+          "text": "うん！　うちの豆料理、ダールとはまた違う味。"
+        }
+      ],
+      "prompt": "In a cozy contemporary Tokyo cafe at noon. Meera in yellow with gold earrings, dark braid on left and smiling Joel in teal on right seated behind a table, looking down eagerly at two distinct lunch sets. Foreground: simple bowl of hearty simmered beans and vegetables with side of white rice in front of Meera, grilled fish fillet on a separate plate in front of Joel. Hands hidden by table, warm wood, leafy plants, sunlight.",
+      "image": "comics/india-03/7.webp",
+      "alt": "ミーラの前には豆の煮込みとご飯、ジョエルの前には焼き魚。二人が料理に顔を近づける。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "食後のひととき",
+      "scene": "青山とミーラが、家族の豆料理の話で笑い合う。",
+      "expression": "ミーラは懐かしそう、青山は顔をほころばせる。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "ミーラさんの家のダールは、どんな味？"
+        },
+        {
+          "by": "meera",
+          "text": "レモンをぎゅっと搾ります。父と私で、いつも最後の一切れを取り合うんです。"
+        }
+      ],
+      "prompt": "Close two-shot at end of the cafe meal. Mio in cobalt jacket with chestnut bob at left in profile, Meera in embroidered marigold top and thick long braid at right faces her, both laughing together as Meera tells a fond story. Natural small crinkles around the eyes. Sunlight and bokeh from leafy cafe window. Only shoulders and faces visible, no hands.",
+      "image": "comics/india-03/8.webp",
+      "alt": "青山とミーラが、家族の豆料理の話で笑い合う。",
+      "status": "ready"
+    }
+  ]
+}

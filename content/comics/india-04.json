@@ -1,0 +1,177 @@
+{
+  "chapter": "india-04",
+  "guests": [
+    "ミーラの母",
+    "ジョエルの友人"
+  ],
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・秋の予定会議",
+      "scene": "イチョウが色づいた秋。ミーラが卓上カレンダーを前に佐伯に帰省を相談する。",
+      "expression": "ミーラは真剣に話しかける。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "ディワリに合わせて帰省したいんです。出発前に試験結果をまとめておいてもいいですか？"
+        },
+        {
+          "by": "saeki",
+          "text": "そうしよう。故郷では、何を楽しみにしてるの？"
+        }
+      ],
+      "prompt": "Warm autumn Tokyo conference room, Meera in embroidered marigold yellow with her single braid speaking to mature Saeki with charcoal jacket and gray hair seen in profile, small desktop calendar without any numbers in foreground. Orange gingko outside. Calm supportive tone. No hands.",
+      "image": "comics/india-04/1.webp",
+      "alt": "イチョウが色づいた秋。ミーラが卓上カレンダーを前に佐伯に帰省を相談する。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "アーメダバード・ディワリの思い出",
+      "scene": "玄関の床に、赤と黄色の花びらをあしらった丸い模様。その周りを小さな灯明が囲む。",
+      "expression": "揺れる炎と華やかな色。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "母と玄関に小さな灯りを並べます。最後の一つをともして、少し離れて見るのが好きで。"
+        }
+      ],
+      "prompt": "Very beautiful close-up Diwali evening at a family home in Ahmedabad. Traditional clay diya lamps, tiny golden flames around the perimeter of a stunning circular rangoli of marigold yellow, fuchsia and peacock-blue flower patterns on the entrance floor. Soft out-of-focus warm colored fairy lights in distance, no people or hands.",
+      "image": "comics/india-04/2.webp",
+      "alt": "玄関の床に、赤と黄色の花びらをあしらった丸い模様。その周りを小さな灯明が囲む。",
+      "status": "ready",
+      "evidence": [
+        "festivals.diwali"
+      ]
+    },
+    {
+      "number": 3,
+      "place": "灯りを眺める二人",
+      "scene": "灯りに照らされたミーラと母が、戸口で顔を寄せて笑う。",
+      "expression": "母娘の顔が灯りに照らされる。",
+      "dialogue": [
+        {
+          "by": "ミーラの母",
+          "text": "今年はちょっと曲がったね。"
+        },
+        {
+          "by": "meera",
+          "text": "そこ、去年も曲がってたよ。"
+        }
+      ],
+      "prompt": "Close two-shot from low angle at same Gujarati home doorway on Diwali. Meera in rich marigold kurta with cream trim, black braid and gold earrings, and her mother aged 58 with gray dark hair in bun, tiny bindi and green sari with burgundy border. They look down towards tiny glowing clay diya lamps in a gently curving row in foreground, laughing together. Night amber light, marigold garlands. No hands.",
+      "image": "comics/india-04/3.webp",
+      "alt": "灯りに照らされたミーラと母が、戸口で顔を寄せて笑う。",
+      "status": "ready",
+      "evidence": [
+        "festivals.diwali"
+      ],
+      "reference": "india-02 #2"
+    },
+    {
+      "number": 4,
+      "place": "東京・予定会議のあと",
+      "scene": "ジョエルとミーラがそれぞれの家の祝い方を話す。",
+      "expression": "ジョエルは懐かしそう。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "ディワリには、近所の友だちがよくお菓子をくれました。"
+        },
+        {
+          "by": "meera",
+          "text": "ジョエルさんの家は、クリスマスに集まるんですよね。"
+        }
+      ],
+      "prompt": "Back in Tokyo office lounge. Joel in a teal shirt short beard smiles toward Meera in yellow at right, sharing a memory. Gentle conversation by windows with autumn ginkgo trees. Tight profile shot, faces and shoulders only.",
+      "image": "comics/india-04/4.webp",
+      "alt": "ジョエルとミーラがそれぞれの家の祝い方を話す。",
+      "status": "ready",
+      "evidence": [
+        "festivals.diwali"
+      ]
+    },
+    {
+      "number": 5,
+      "place": "コーチ・クリスマスの思い出",
+      "scene": "コーチの家の窓辺に手作りの赤い星が光る。ジョエルと父が並んで笑っている。",
+      "expression": "家族のにぎやかな笑顔。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "そう。玄関からうちの星が見えると、帰ってきたなって思います。"
+        }
+      ],
+      "prompt": "Kochi Kerala Christmas evening inside a contemporary family home. Large luminous RED paper many-point Christmas star with glowing cutouts in center of an open window at dusk, coconut tree silhouette beyond. Joel with black curly hair short beard in teal shirt and his father graying hair and gray mustache in cream shirt smiling in profile beside the brightly lit star and family gathering, beautiful detail, no hands.",
+      "image": "comics/india-04/5.webp",
+      "alt": "コーチの家の窓辺に手作りの赤い星が光る。ジョエルと父が並んで笑っている。",
+      "status": "ready",
+      "evidence": [
+        "festivals.christmas"
+      ],
+      "reference": "india-02 #6"
+    },
+    {
+      "number": 6,
+      "place": "コーチ・イードの日の思い出",
+      "scene": "菓子が積まれた友人宅の戸口で、ジョエルが友人と笑顔で挨拶を交わす。",
+      "expression": "気心の知れた二人の表情。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "ラマダン明けのイードには、友だちの家へ挨拶に行ったことも。"
+        },
+        {
+          "by": "ジョエルの友人",
+          "text": "いらっしゃい。甘いもの、まだ入る？"
+        }
+      ],
+      "prompt": "Different memory, NOT Christmas. Warm daylight in Kochi at an open residential doorway on Eid al-Fitr. Joel in deep teal with short beard at left smiling toward his longtime friend, a young adult Indian man with short straight dark hair and trimmed beard in an elegant cream kurta at right. Both chat affectionately. No party decorations, no star, only greenery and small tray of sweets on side table. Shoulders up.",
+      "image": "comics/india-04/6.webp",
+      "alt": "菓子が積まれた友人宅の戸口で、ジョエルが友人と笑顔で挨拶を交わす。",
+      "status": "ready",
+      "evidence": [
+        "festivals.eid"
+      ]
+    },
+    {
+      "number": 7,
+      "place": "東京・帰省の相談",
+      "scene": "東京に戻り、佐伯がジョエルに年末の予定を聞く。",
+      "expression": "佐伯は気遣い、ジョエルはゆっくり考える。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "ジョエルさんは、今年のクリスマスは帰る予定？"
+        },
+        {
+          "by": "joel",
+          "text": "今年は日本です。夜にみんなと電話できたら、と思ってます。"
+        }
+      ],
+      "prompt": "Modern Tokyo office lounge. Saeki older man salt and pepper hair and charcoal jacket listens attentively to Joel in teal and curly hair explaining his plans. Two men in side view, autumn Tokyo skyline. No arms or hands in shot.",
+      "image": "comics/india-04/7.webp",
+      "alt": "東京に戻り、佐伯がジョエルに年末の予定を聞く。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "冬・ジョエルの部屋",
+      "scene": "東京の夜景に赤い星の飾りが浮かぶ。ジョエルはノートパソコン越しに父に話しかける。",
+      "expression": "故郷を思い、ジョエルが笑う。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "もしもし、父さん？　今年はこっちにも星を飾ったよ。"
+        }
+      ],
+      "prompt": "Winter night closing image. Joel alone in Tokyo, close view of his curly hair and kind happy face in teal shirt, leaning in to speak on a video call over an open laptop with only the back visible. A large glowing red many-point cutout paper Christmas star hanging in his window, cool blue Tokyo night skyline outside. No writing. No hands. Cinematic glow.",
+      "image": "comics/india-04/8.webp",
+      "alt": "東京の夜景に赤い星の飾りが浮かぶ。ジョエルはノートパソコン越しに父に話しかける。",
+      "status": "ready",
+      "evidence": [
+        "festivals.christmas"
+      ]
+    }
+  ]
+}

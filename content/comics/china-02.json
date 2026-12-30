@@ -1,0 +1,177 @@
+{
+  "chapter": "china-02",
+  "guests": [
+    "張の母",
+    "張の父",
+    "張のおば"
+  ],
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・開発室",
+      "scene": "卓上カレンダーを前に、張が青山に声をかける。",
+      "expression": "張は少し緊張。青山は手を止める。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "春節に成都へ帰りたくて。木曜のデモ、代わってもらえますか？"
+        }
+      ],
+      "prompt": "Tokyo engineering studio in January. Medium two-shot: Yuqing in red at left speaking a little hesitantly with kind eyes to Mio in blue at right by a light oak desk. Small triangular standing calendar with a grid of blank squares in the foreground, winter city through window. Both women's hands below the frame.",
+      "image": "comics/china-02/1.webp",
+      "alt": "卓上カレンダーを前に、張が青山に声をかける。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "開発室の窓辺",
+      "scene": "張の方を向いた青山が、笑顔で引き受ける。",
+      "expression": "青山は好奇心、張は安堵。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "いいですよ。リハーサルは一緒にしましょう。ご実家ではどんなお正月を？"
+        },
+        {
+          "by": "yu",
+          "text": "まずは母と台所に立ちます。私、毎年同じ係なんです。"
+        }
+      ],
+      "prompt": "Reverse closeup of Mio's bright curious smile as she nods, speaking leftward toward Yuqing's red shoulder and black ponytail at left edge. Sunlight through contemporary studio windows, indoor plant. No posed gestures.",
+      "image": "comics/china-02/2.webp",
+      "alt": "張の方を向いた青山が、笑顔で引き受ける。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "成都・年越しの午後",
+      "scene": "赤い灯籠の下で、張と母がエプロンをつけ、料理を一緒に盛りつけている。",
+      "expression": "母はいたずらっぽく、張は待ちきれない笑顔。",
+      "dialogue": [
+        {
+          "by": "張の母",
+          "text": "おかえり。今年も腊腸（ラーチャン）を並べてね。"
+        },
+        {
+          "by": "yu",
+          "text": "うん。端っこは、私が食べていいんだよね？"
+        }
+      ],
+      "prompt": "Change scene to lived-in modern apartment kitchen in Chengdu decorated for Lunar New Year. Yuqing at left her signature red sweater, high ponytail, now wearing an ivory apron. At right her smiling 58 year old mother with short gently curled dark graying hair in a plum sweater, green apron. Both look down at a white porcelain plate on counter with slices of dark red Chinese sausage. Warm sunset, a small plain red lantern in background, steam rising from pot.",
+      "image": "comics/china-02/3.webp",
+      "alt": "赤い灯籠の下で、張と母がエプロンをつけ、料理を一緒に盛りつけている。",
+      "status": "ready",
+      "evidence": [
+        "spring.reunion"
+      ]
+    },
+    {
+      "number": 4,
+      "place": "台所の作業台",
+      "scene": "白い皿に、薄く切った赤褐色の腊腸が花のように並んでいる。",
+      "expression": "食卓の期待を料理の寄りで描く。",
+      "dialogue": [
+        {
+          "by": "張の母",
+          "text": "味見係まで引き受けてくれるの？"
+        }
+      ],
+      "prompt": "Beautiful close-up overhead FOOD ONLY of detailed thin oval slices of Chinese cured reddish mahogany sausage flecked with white fat meticulously arranged like petals in rings on a white porcelain plate with thin blue painted rim. A tiny end piece beside it on a wooden cutting board. Tangerines, soft red and gold atmosphere. No hands or people.",
+      "image": "comics/china-02/4.webp",
+      "alt": "白い皿に、薄く切った赤褐色の腊腸が花のように並んでいる。",
+      "status": "ready",
+      "evidence": [
+        "spring.food"
+      ]
+    },
+    {
+      "number": 5,
+      "place": "大みそかの夕食",
+      "scene": "張と両親が丸ごとの魚や花の形に並べた腸詰めを囲み、笑顔で年を越す。",
+      "expression": "ほっとした家族の笑顔。",
+      "dialogue": [
+        {
+          "by": "張の父",
+          "text": "今年はずいぶんきれいに並んだなあ。"
+        },
+        {
+          "by": "yu",
+          "text": "去年は画面越しだったからね。やっぱり、ここで食べるとおいしい。"
+        }
+      ],
+      "prompt": "Warm wide interior of modern Chengdu apartment at New Year's Eve night. Yuqing center in red sweater high ponytail, her mother with short wavy dark gray hair in plum sweater at left and father 60 with graying hair in navy pullover at right smiling at each other over round dining table. Only these three. Whole steamed fish, white plate of thin red Chinese sausage slices arranged in flower, greens, rice bowls, tangerines, red lantern in window. Hands below table.",
+      "image": "comics/china-02/5.webp",
+      "alt": "張と両親が丸ごとの魚や花の形に並べた腸詰めを囲み、笑顔で年を越す。",
+      "status": "ready",
+      "evidence": [
+        "spring.food"
+      ]
+    },
+    {
+      "number": 6,
+      "place": "新年・親戚の家",
+      "scene": "赤い飾りの玄関で、張が年上のおばに新年の挨拶をする。",
+      "expression": "張は声を弾ませ、おばは目を細める。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "おばさん、明けましておめでとう！　今年も元気でね。"
+        },
+        {
+          "by": "張のおば",
+          "text": "よく来たねえ。さあ、入って。"
+        }
+      ],
+      "prompt": "Cheerful daytime Lunar New Year greeting. In a contemporary apartment doorway with tiny red hanging festive ornaments, Yuqing in red sweater and high ponytail on left (side view) greets her beaming 65-year-old aunt with short silvery perm and dark purple cardigan at right. Chest-up two women lean slightly towards each other, faces prominent. No lettering, no hand gestures.",
+      "image": "comics/china-02/6.webp",
+      "alt": "赤い飾りの玄関で、張が年上のおばに新年の挨拶をする。",
+      "status": "ready",
+      "evidence": [
+        "spring.greeting"
+      ]
+    },
+    {
+      "number": 7,
+      "place": "東京・休憩室",
+      "scene": "職場に戻った張が、陳に春節のことを尋ねる。陳がスマートフォンで写真を見せる。",
+      "expression": "張は興味津々。陳は思い出し笑い。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "陳さんは、今年は広州に帰れました？"
+        },
+        {
+          "by": "kai",
+          "text": "今年は日本から電話で挨拶しました。すぐに届いたのが、この写真。"
+        }
+      ],
+      "prompt": "Back at work in modern Tokyo office break room. Friendly Kai with round glasses and sage-green collared shirt on right smiles showing the back of a small dark phone, screen angled away toward Yuqing in red sweater at left leaning in interestedly. Contemporary office kitchenette and city skyline, crisp winter light. One hand only holding the phone. No food in office.",
+      "image": "comics/china-02/7.webp",
+      "alt": "職場に戻った張が、陳に春節のことを尋ねる。陳がスマートフォンで写真を見せる。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "広州・陳の家族が送った写真",
+      "scene": "大きな器にエビやしいたけ、肉、大根などがぎっしりと重なった料理、盆菜。",
+      "expression": "食卓のにぎわいを料理の寄りで描く。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "うちは大鉢に具を重ねる盆菜（プンチョイ）。底の大根に味がしみててね。"
+        },
+        {
+          "by": "yu",
+          "text": "ああ、それは電話じゃ届かないですね。"
+        }
+      ],
+      "prompt": "Extreme appealing close-up, the actual food memory fills the whole panel (no phone). A single big round Cantonese poon choi celebration basin full to its rim with layered ingredients: ring of orange whole prawns, glossy brown shiitake mushrooms, slices of roast goose, daikon and bright greens. Red festive tablecloth, small teacups and tangerines, warm light. No people, no hands.",
+      "image": "comics/china-02/8.webp",
+      "alt": "大きな器にエビやしいたけ、肉、大根などがぎっしりと重なった料理、盆菜。",
+      "status": "ready",
+      "evidence": [
+        "spring.food"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "chapter": "india-05",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・新製品の打ち合わせ",
+      "scene": "青山がセンサーの試験をミーラに依頼する。",
+      "expression": "二人ともしっかりうなずく。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "このセンサーの試験、金曜までにお願いできますか？"
+        },
+        {
+          "by": "meera",
+          "text": "はい。結果をまとめておきます。"
+        }
+      ],
+      "prompt": "At a Japanese consumer technology lab meeting table. Mio in blue jacket chestnut bob at left and Meera in yellow with long black braid at right face each other with friendly confident smiles and nod. Small white thermometer sensor with coiled white cable on wood workbench in foreground. No hands. Daylight.",
+      "image": "comics/india-05/1.webp",
+      "alt": "青山がセンサーの試験をミーラに依頼する。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "木曜・試験室",
+      "scene": "ミーラが眉を寄せて画面を見る。折れ線が一か所だけ高く跳ね上がっている。",
+      "expression": "ミーラは眉を寄せる。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "あれ？　一度だけ、値が大きく跳ねてる。"
+        }
+      ],
+      "prompt": "Medium shot at an electronics test station. Meera with gold hoops and braid in embroidered yellow looks toward desktop monitor with calm concentration, slight frown. On display a plain teal trace with a single high peak at center, no numeric labels. A white wired sensor on a low stand on bench, hands fully below frame.",
+      "image": "comics/india-05/2.webp",
+      "alt": "ミーラが眉を寄せて画面を見る。折れ線が一か所だけ高く跳ね上がっている。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "金曜・結果の共有",
+      "scene": "印刷したグラフの一か所だけ突出した部分に、赤鉛筆で丸がついている。",
+      "expression": "ミーラは報告し、青山は戸惑う。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "結果です。気になる値に印をつけました。"
+        },
+        {
+          "by": "mio",
+          "text": "ありがとう。それで、このままデモに使っていいのかな？"
+        }
+      ],
+      "prompt": "Object closeup of a printout on an oak desk covering the frame. One thin horizontal teal line graph with only ONE tall narrow upward spike, circled with red pencil. Red pencil lying diagonally beside the page. A white sensor with a white lead beside it. No letters or numbers or people.",
+      "image": "comics/india-05/3.webp",
+      "alt": "印刷したグラフの一か所だけ突出した部分に、赤鉛筆で丸がついている。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "デモまであと半日",
+      "scene": "ミーラと青山が驚いた顔で見つめ合う。",
+      "expression": "二人の前提の違いが表れる。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "私が決めていいんですか？　前のチームでは、試験と判定は別の担当でした。"
+        },
+        {
+          "by": "mio",
+          "text": "私、使えるかどうかの意見までお願いしたつもりで……。"
+        }
+      ],
+      "prompt": "Tokyo test room tight two-shot. Meera with dark braid, gold earrings and marigold shirt at right has raised eyebrows and a puzzled expression. Mio with brown bob in blue at left draws breath in slight surprise. They look at each other, nobody angry. Close faces, no hands.",
+      "image": "comics/india-05/4.webp",
+      "alt": "ミーラと青山が驚いた顔で見つめ合う。",
+      "status": "ready"
+    },
+    {
+      "number": 5,
+      "place": "二人で整理",
+      "scene": "青山は依頼したときの言葉を振り返る。",
+      "expression": "青山が恐縮しつつ、はっきり話す。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "「試験をお願い」だけじゃ、分からないよね。使っていいかどうか、理由も添えて提案してほしいんです。"
+        }
+      ],
+      "prompt": "Closeup of thoughtful apologetic Mio with chestnut short bob, gold studs, cobalt jacket. Looks earnestly toward a hint of Meera’s black hair at the right of frame in a bright test lab. Gentle natural emotion. Faces only.",
+      "image": "comics/india-05/5.webp",
+      "alt": "青山は依頼したときの言葉を振り返る。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "試験台の前",
+      "scene": "試験台に同じ白いケーブルが二本。ミーラがもう一度試す方法を提案する。",
+      "expression": "ミーラは落ち着きを取り戻す。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "予備のケーブルで再試験したいです。交換は私の判断で？"
+        },
+        {
+          "by": "mio",
+          "text": "はい。デモに使うかの最終判断は、佐伯さんです。"
+        }
+      ],
+      "prompt": "Meera in gold with braid at left speaks with clarity to Mio facing her on right. Two different white cables coiled neatly on a desk with a sensor and multimeter, electronics lab. Their upper bodies behind the desk. Hands out of sight behind equipment.",
+      "image": "comics/india-05/6.webp",
+      "alt": "試験台に同じ白いケーブルが二本。ミーラがもう一度試す方法を提案する。",
+      "status": "ready",
+      "revision": "docs/art/review-india.txt (top right)"
+    },
+    {
+      "number": 7,
+      "place": "午後・佐伯への相談",
+      "scene": "ミーラが二つのグラフを示して報告する。片方には赤丸をつけた山、もう一方にはほぼ平らな線。",
+      "expression": "ミーラは慎重、佐伯はうなずく。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "交換後は安定しました。でも原因はまだ不明です。今日は録画での紹介を提案します。"
+        },
+        {
+          "by": "saeki",
+          "text": "そうしよう。先方への説明は私が引き受けます。"
+        }
+      ],
+      "prompt": "Medium three-person scene in office. Meera marigold shirt at left reporting seriously, Mio cobalt at center listening and Saeki, mature Japanese manager with swept gray hair and charcoal jacket at right, nodding. Paper with a graph on the table, afternoon. Upper bodies, no gestures.",
+      "image": "comics/india-05/7.webp",
+      "alt": "ミーラが二つのグラフを示して報告する。片方には赤丸をつけた山、もう一方にはほぼ平らな線。",
+      "status": "ready",
+      "revision": "docs/art/review-india.txt (bottom right)"
+    },
+    {
+      "number": 8,
+      "place": "次の試験の前に",
+      "scene": "青山とミーラが三色の付箋を並べたノートを見て、ほっとした表情を浮かべる。",
+      "expression": "二人はほっとして笑う。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "次は、最初に「何を渡すか」と「誰が決めるか」を書いておこう。"
+        },
+        {
+          "by": "meera",
+          "text": "「迷ったときに誰に相談するか」もお願いします。"
+        }
+      ],
+      "prompt": "Closing shot. Mio in blue at left and Meera in marigold at right smile in relief and glance down at notebook open on work table, three small colored sticky notes on it, two blue pens. Both lit by warm natural afternoon light. No hands.",
+      "image": "comics/india-05/8.webp",
+      "alt": "青山とミーラが三色の付箋を並べたノートを見て、ほっとした表情を浮かべる。",
+      "status": "ready"
+    }
+  ]
+}

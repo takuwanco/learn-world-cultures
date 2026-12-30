@@ -1,0 +1,161 @@
+{
+  "chapter": "china-04",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・午前の作業机",
+      "scene": "青山が机に広げた白黒の写真に、よく似た試作機が二台。陳が後ろからのぞき込む。",
+      "expression": "青山は焦り、通りかかった陳が足を止める。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "どっちが今月の試作機だろう。会議までに確かめたいのに。"
+        },
+        {
+          "by": "kai",
+          "text": "カラーの写真、ありますか？　底のシールで分かるかも。"
+        }
+      ],
+      "prompt": "Tokyo design office, overcast rainy morning. A worried Mio in blue at her desk in foreground looks down at neatly spread black and white photos of a small rectangular silver electronic gauge. Kai with green shirt and thin round glasses has paused behind, looking at the same photos. No readable text and no gesticulating. Medium composition.",
+      "image": "comics/china-04/1.webp",
+      "alt": "青山が机に広げた白黒の写真に、よく似た試作機が二台。陳が後ろからのぞき込む。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "試験記録のカラー写真",
+      "scene": "同じ形の試作機の底に小さなシールが見える。左の写真は青い丸、右はオレンジ色の丸。",
+      "expression": "手がかりを接写。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "青い丸が今月の分。工場の人に教わったんです。"
+        },
+        {
+          "by": "mio",
+          "text": "本当だ！　左の方ですね。助かりました。"
+        }
+      ],
+      "prompt": "Objects only, detailed overhead still life on wooden work desk. Side-by-side two paper photographs of the bottom of the very same small rectangular silver electronic meter with four little metal screws and feet. A clearly visible round BLUE dot sticker on one device, a round orange dot sticker on the other device. Coffee mug and graphite pencil. No lettering.",
+      "image": "comics/china-04/2.webp",
+      "alt": "同じ形の試作機の底に小さなシールが見える。左の写真は青い丸、右はオレンジ色の丸。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "昼休み・エレベーター前",
+      "scene": "窓の外は雨。陳が昼食に誘うと、青山は少し困った顔をする。",
+      "expression": "陳は気軽に声をかけ、青山は少し戸惑う。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "向かいの麺屋に行きませんか？　雨の日は空いてますよ。"
+        },
+        {
+          "by": "mio",
+          "text": "今日はちょっと……。"
+        }
+      ],
+      "prompt": "By brushed metal elevator doors with glass windows overlooking a rainy Tokyo street. Candid tight profile two-shot, Kai in sage shirt and glasses smiles invitingly at Mio with short brown bob in cobalt jacket, who glances away hesitating a little. Chest up, no hands.",
+      "image": "comics/china-04/3.webp",
+      "alt": "窓の外は雨。陳が昼食に誘うと、青山は少し困った顔をする。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "エレベーター前",
+      "scene": "青山が陳に向き直り、別の日を提案する。",
+      "expression": "青山は笑顔、陳はうなずく。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "お昼に用事があるんです。木曜なら行けますよ。"
+        },
+        {
+          "by": "kai",
+          "text": "じゃ、木曜。晴れても行きましょう。"
+        }
+      ],
+      "prompt": "Reverse angle closer on Mio’s warm face with chin-length brown bob and gold studs, brightening with a smile in conversation. Kai with round glasses seen in profile opposite smiling. Elevator lobby, rainy window bokeh, heads and shoulders only.",
+      "image": "comics/china-04/4.webp",
+      "alt": "青山が陳に向き直り、別の日を提案する。",
+      "status": "ready"
+    },
+    {
+      "number": 5,
+      "place": "木曜・青空の下",
+      "scene": "晴れた木曜、青山と陳が並んで歩く。麺屋の前に長い行列ができている。",
+      "expression": "待ち合わせがかなって二人は上機嫌。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "見事に晴れましたね。"
+        },
+        {
+          "by": "kai",
+          "text": "行列も、見事です。"
+        }
+      ],
+      "prompt": "Establishing wide shot of a cheerful sunlit Tokyo side street, deep blue sky, tree shadows. Mio with brown bob in cobalt jacket and Kai in sage-green shirt and glasses seen from behind side by side walking toward ramen shop with plain navy noren awning. Small orderly queue at the entrance. No signs or writing.",
+      "image": "comics/china-04/5.webp",
+      "alt": "晴れた木曜、青山と陳が並んで歩く。麺屋の前に長い行列ができている。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "麺屋のカウンター",
+      "scene": "二人の前に湯気の上がる麺が出てくる。",
+      "expression": "陳は懐かしそうに語る。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "広州の工場で働き始めたころも、よく先輩とこうして並んだなあ。"
+        },
+        {
+          "by": "mio",
+          "text": "どんな話をしてたんですか？"
+        }
+      ],
+      "prompt": "Cozy ramen shop interior warm afternoon light, wooden counter, two steaming bowls of noodles in front. Kai in green with round glasses and Mio in blue and short brown bob side by side talking warmly, looking at each other, shoulders up, bowls on counter, no hands.",
+      "image": "comics/china-04/6.webp",
+      "alt": "二人の前に湯気の上がる麺が出てくる。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "陳の思い出・広州",
+      "scene": "広州の通りに面した麺屋。陳が作業着の先輩と肩を並べ、笑い合っている。",
+      "expression": "先輩が笑い、陳が安心した顔で聞いている。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "最初はサッカーばっかり。そのうち、仕事で困ったことも聞けるようになって。"
+        }
+      ],
+      "prompt": "Memory, Guangzhou at sunset, outdoor noodle shop under a cream arcade, banyan foliage and scooters on warm lantern street. Younger-looking Kai still with round glasses, now in dark jade-green shirt laughs with a senior colleague, a middle aged clean shaven Chinese man with crew cut hair in light gray work jacket, Chinese ceramic noodle bowls. Wide street atmosphere, no lettering.",
+      "image": "comics/china-04/7.webp",
+      "alt": "広州の通りに面した麺屋。陳が作業着の先輩と肩を並べ、笑い合っている。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "翌週・東京の設計机",
+      "scene": "青山の説明図には、機器の底に青い丸いシール。隣の陳が身を乗り出して見る。",
+      "expression": "陳は期待し、青山は意欲的。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "陳さん、工場見学の案内に使う図、描いてみたんです。"
+        },
+        {
+          "by": "kai",
+          "text": "おお、底のシールまで！　これ、次の新人さんにも見せたいな。"
+        }
+      ],
+      "prompt": "Back to sunny Tokyo design office. Mio in cobalt blazer beside happy Kai in sage and round glasses. They look down at a sheet with a neat product design sketch of the underside of a rectangular pale electronic meter including a small circular blue dot. The paper is flat on desk, not held. No words. Indirect sunlight through window.",
+      "image": "comics/china-04/8.webp",
+      "alt": "青山の説明図には、機器の底に青い丸いシール。隣の陳が身を乗り出して見る。",
+      "status": "ready"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "chapter": "india-01",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・昼休みの終わり",
+      "scene": "ミーラが窓辺で電話を終え、青山が顔を上げる。",
+      "expression": "ミーラはやさしく笑っている。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "楽しそうな電話でしたね。今のは何語ですか？"
+        },
+        {
+          "by": "meera",
+          "text": "グジャラート語です。母が今朝の市場の話をしてくれて。"
+        }
+      ],
+      "prompt": "Tokyo office by a light-filled window and shelves of plants at noon. Meera with gold earrings, marigold embroidered top and dark braid on right just ended a call, a dark phone lying on table below. Mio with chestnut bob and cobalt blazer on left speaks curiously and warmly. Chest up. Both hands out of view.",
+      "image": "comics/india-01/1.webp",
+      "alt": "ミーラが窓辺で電話を終え、青山が顔を上げる。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "ミーラの故郷・アーメダバード",
+      "scene": "朝日を浴びた細い通り。木彫りで飾られた窓の下に野菜の屋台が出ている。",
+      "expression": "風に洗濯物の揺れる明るい朝。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "ここ、実家の近くなんです。朝は窓を開ける前から、野菜売りの声が聞こえてきます。"
+        }
+      ],
+      "prompt": "Establishing shot, the memory fills the panel, no main characters. Heritage pol houses of the old city of Ahmedabad Gujarat with intricate carved dark wooden projecting enclosed balconies on ochre and pale turquoise facades. Sunlight in narrow lane, local vegetable cart below, clothes drying, gentle life and morning light. No signs or lettering.",
+      "image": "comics/india-01/2.webp",
+      "alt": "朝日を浴びた細い通り。木彫りで飾られた窓の下に野菜の屋台が出ている。",
+      "status": "ready",
+      "evidence": [
+        "gujarat.city"
+      ]
+    },
+    {
+      "number": 3,
+      "place": "ジョエルも合流",
+      "scene": "ジョエルが会話に加わり、青山がふと尋ねる。",
+      "expression": "青山は素朴な疑問、ジョエルは笑顔。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "ジョエルさんにも、今の会話は分かります？"
+        },
+        {
+          "by": "joel",
+          "text": "ほとんど分からないなあ。うちで話すのはマラヤーラム語です。"
+        }
+      ],
+      "prompt": "Back in modern Tokyo office. Joel in teal shirt, short beard, neat curls on left with a genial open smile speaking to Mio with bob in blue jacket at right. Over the edge of a table, office windows. Close two-shot, no raised hands.",
+      "image": "comics/india-01/3.webp",
+      "alt": "ジョエルが会話に加わり、青山がふと尋ねる。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "ジョエルの故郷・コーチ",
+      "scene": "夕日の海辺に、長い支柱から大きな漁網が下がっている。手前の岸辺には一艘の舟。",
+      "expression": "穏やかな海風を描く。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "僕の故郷のコーチです。この海沿いをよく父と歩きました。"
+        },
+        {
+          "by": "mio",
+          "text": "大きな網！　どうやって上げるんだろう。"
+        }
+      ],
+      "prompt": "Kochi Fort Kochi seafront Kerala at golden hour, no primary characters. Iconic enormous traditional Chinese fishing nets of Kochi suspended from tall wooden lever poles stretch over the sea. A small wooden boat, palm trees, distant ships, birds. Scenic emotional landscape, copper sunlight glitters.",
+      "image": "comics/india-01/4.webp",
+      "alt": "夕日の海辺に、長い支柱から大きな漁網が下がっている。手前の岸辺には一艘の舟。",
+      "status": "ready",
+      "evidence": [
+        "kerala.coast"
+      ]
+    },
+    {
+      "number": 5,
+      "place": "東京・午後の打ち合わせ",
+      "scene": "話題は午後の会議へ。ミーラとジョエルが机の上の計測器を一緒に見ている。",
+      "expression": "二人は集中している。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "二人で仕事の話をするときは？"
+        },
+        {
+          "by": "meera",
+          "text": "英語が多いですね。日本語で話すこともあります。"
+        }
+      ],
+      "prompt": "Medium side view of Meera in yellow and Joel in teal side by side at a modern engineering desk with a small silver electronic meter, neatly coiled cable and laptop. They talk while examining the device closely with focused expressions. Quiet Tokyo design lab, bright natural light, no gestures.",
+      "image": "comics/india-01/5.webp",
+      "alt": "話題は午後の会議へ。ミーラとジョエルが机の上の計測器を一緒に見ている。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "会議の準備",
+      "scene": "青山がファイルを開き、二人に次回の資料の読み方を尋ねる。",
+      "expression": "青山が気遣い、ジョエルが少し考える。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "今度の仕様書、どんなふうに書くと読みやすいですか？"
+        },
+        {
+          "by": "joel",
+          "text": "本文は日本語で大丈夫です。部品名は英語もあるとうれしいな。"
+        }
+      ],
+      "prompt": "Close two-shot. Friendly Mio on left in cobalt blue, chestnut hair, has an open binder on the table, listens to Joel on right whose black curls and dark beard frame a thoughtful face. Soft side light. No visible lettering, hands behind binder.",
+      "image": "comics/india-01/6.webp",
+      "alt": "青山がファイルを開き、二人に次回の資料の読み方を尋ねる。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "資料を見ながら",
+      "scene": "ミーラが部品の写真と実物を見比べる。",
+      "expression": "ミーラの表情が明るくなる。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "私には、実物の写真が一番助かります。名前が分かっても、形が浮かばないことがあって。"
+        }
+      ],
+      "prompt": "Meera, her dark braid, marigold embroidered blouse, warm brown skin and small gold hoops, eyes looking down in recognition at a photograph and a matching small white plastic sensor on the desk. Soft close-up with the physical object in foreground. No hands.",
+      "image": "comics/india-01/7.webp",
+      "alt": "ミーラが部品の写真と実物を見比べる。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "翌週・会議室",
+      "scene": "部品の写真を大きく映した画面を前に、青山と二人が笑顔になる。",
+      "expression": "青山も助かったことに気づく。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "写真、入れて正解でした。私、隣の部品と取り違えてました。"
+        },
+        {
+          "by": "joel",
+          "text": "じゃあ、三人ともこれで安心ですね。"
+        }
+      ],
+      "prompt": "Closing wide shot bright modern Tokyo meeting room. Large screen centered behind them displaying a simple photograph of small white sensor with cable, no text. Mio with chestnut bob at left and Meera gold braid center and Joel teal at right all turned to each other with warm relaxed smiles. Three colleagues, hands well below frame.",
+      "image": "comics/india-01/8.webp",
+      "alt": "部品の写真を大きく映した画面を前に、青山と二人が笑顔になる。",
+      "status": "ready"
+    }
+  ]
+}

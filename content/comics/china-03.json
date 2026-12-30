@@ -1,0 +1,147 @@
+{
+  "chapter": "china-03",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・設計レビュー",
+      "scene": "設計図が映る会議室。佐伯が同僚の前で眉をひそめ、陳に厳しく指摘する。陳は目を見開く。",
+      "expression": "佐伯は焦り、陳は驚く。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "陳さん、このすき間じゃ工具が入らないよ。設計の基本だろう？"
+        }
+      ],
+      "prompt": "At a design review inside a modern Japanese measuring instrument company. Saeki, older gray-haired manager in charcoal jacket at left, frowns urgently toward Kai, green shirt and glasses at right, who looks taken aback. Behind them a screen showing a simplified 3D outline of a small rectangular silver measuring device with side panel, no text. Edge of a colleague’s head in foreground. Chest and faces, no hands.",
+      "image": "comics/china-03/1.webp",
+      "alt": "設計図が映る会議室。佐伯が同僚の前で眉をひそめ、陳に厳しく指摘する。陳は目を見開く。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "同じ会議室",
+      "scene": "陳が視線を落とす。向こうの席では青山が様子をうかがっている。",
+      "expression": "陳は口を結び、青山は気遣う。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "……確認します。"
+        }
+      ],
+      "prompt": "Emotionally charged closeup. Kai with thin round glasses and sage shirt looks down in embarrassment, lips pressed. In background Mio in blue and chestnut bob looks sideways to him with concern. Shallow depth of field, cool office light. Tight on faces only.",
+      "image": "comics/china-03/2.webp",
+      "alt": "陳が視線を落とす。向こうの席では青山が様子をうかがっている。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "レビュー直後・作業台",
+      "scene": "作業台の計測器。側面のねじのすぐ横に固定板があり、ドライバーを差し込む余地がない。",
+      "expression": "手戻りの原因になる狭さを接写。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "試作の手配をいったん止めよう。明日にはこの寸法で部品ができてしまう。"
+        }
+      ],
+      "prompt": "Dramatic detail shot of the actual industrial prototype on a light wood workbench. Only objects. A cream metal electronic measuring box with a tiny silver Phillips-head screw on a side wall, a vertical silver support plate very close beside it prevents screwdriver access. An unheld slim blue-handled screwdriver lies next to the box. No hands or people.",
+      "image": "comics/china-03/3.webp",
+      "alt": "作業台の計測器。側面のねじのすぐ横に固定板があり、ドライバーを差し込む余地がない。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "廊下・二人で",
+      "scene": "廊下で、佐伯が心配そうに陳の顔を見る。陳は少しためらう。",
+      "expression": "佐伯は心配そう。陳は少し迷う。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "さっき、途中で黙ったのが気になって。"
+        },
+        {
+          "by": "kai",
+          "text": "工具の件はすぐに教えてほしかったです。でも……。"
+        }
+      ],
+      "prompt": "Quiet corridor with window overlooking Tokyo. Side profile two-shot: Kai in sage green and round glasses at right paused, thoughtful, and mature Saeki in charcoal jacket at left looking gently concerned toward Kai. Chest up composition, hands fully out of frame.",
+      "image": "comics/china-03/4.webp",
+      "alt": "廊下で、佐伯が心配そうに陳の顔を見る。陳は少しためらう。",
+      "status": "ready"
+    },
+    {
+      "number": 5,
+      "place": "廊下の窓辺",
+      "scene": "陳は顔を上げ、佐伯の目を見て伝える。",
+      "expression": "勇気を出して率直に話す。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "みんなの前で「基本だ」と言われて、僕には設計を任せられないって聞こえたんです。"
+        }
+      ],
+      "prompt": "Close-up of Kai with thin round glasses in green shirt from Saeki’s point of view, speaking candidly, eye contact with Saeki’s gray-haired head at right edge. Disappointed but calm, candid expression. Window-lit Japanese office hallway, only faces.",
+      "image": "comics/china-03/5.webp",
+      "alt": "陳は顔を上げ、佐伯の目を見て伝える。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "窓辺・佐伯の返事",
+      "scene": "佐伯が目を伏せ、陳に頭を下げる。",
+      "expression": "佐伯が反省し、静かに謝る。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "ごめん。急いでいたとはいえ、あれは言い過ぎた。手配は止めたから、直し方を一緒に考えよう。"
+        }
+      ],
+      "prompt": "Reverse closeup of Saeki in charcoal jacket and pale blue shirt angled towards Kai at left edge. Mature manager with salt and pepper hair looks apologetic and inclines his head in a sincere brief bow. Warm daylight corridor. Shoulders up, no hands.",
+      "image": "comics/china-03/6.webp",
+      "alt": "佐伯が目を伏せ、陳に頭を下げる。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "午後・仕切り直しの会議",
+      "scene": "午後の会議。固定板の図の前で、佐伯が陳に発言を促す。陳が同僚に向かって説明する。",
+      "expression": "佐伯が落ち着いて問い、陳が説明する。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "このねじの横に工具の幅が必要です。陳さん、案を説明してもらえますか。"
+        },
+        {
+          "by": "kai",
+          "text": "固定板を少し外へずらせば、工具が入ります。"
+        }
+      ],
+      "prompt": "Meeting room in warmer afternoon light. Kai in green shirt with spectacles NOW speaks with renewed confidence beside older gray-haired Saeki in charcoal suit, who listens respectfully. They are standing behind a small white electronic meter prototype on the table, sketch of simple bracket on display behind, two colleagues heads seen only from rear in foreground. No gestures.",
+      "image": "comics/china-03/7.webp",
+      "alt": "午後の会議。固定板の図の前で、佐伯が陳に発言を促す。陳が同僚に向かって説明する。",
+      "status": "ready",
+      "revision": "docs/art/review-instruments.txt (top left)"
+    },
+    {
+      "number": 8,
+      "place": "会議のあと・設計机",
+      "scene": "固定板を外した計測器の横で、陳が青いドライバーをねじに当てる。青山が手元を見つめている。",
+      "expression": "陳は晴れやかに、青山は真剣に。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "その位置でカバーに当たらないか、私も見ておくね。"
+        },
+        {
+          "by": "kai",
+          "text": "お願いします。僕は工具を当てて、必要な幅を測ります。"
+        }
+      ],
+      "prompt": "Warm closing medium close-up. Mio in cobalt blue and Kai in sage green and glasses lean in side by side, speaking thoughtfully while looking down at a small box-shaped white measuring instrument on workbench. Kai smiles with relief. Tools clearly lying on desk. Sun through blinds. No hands.",
+      "image": "comics/china-03/8.webp",
+      "alt": "固定板を外した計測器の横で、陳が青いドライバーをねじに当てる。青山が手元を見つめている。",
+      "status": "ready",
+      "revision": "docs/art/review-instruments.txt (top right)"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "chapter": "china-05",
+  "panels": [
+    {
+      "number": 1,
+      "place": "朝会・実装方針の確認",
+      "scene": "佐伯が画面を見せて、張に保存機能を依頼する。",
+      "expression": "佐伯は納期を念頭に置き、張は集中して聞く。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "明日の実演は、ボタンを押したら測定結果を保存する形でいこう。"
+        },
+        {
+          "by": "yu",
+          "text": "どうして手動にするんですか？"
+        }
+      ],
+      "prompt": "Wide morning meeting. Saeki in charcoal jacket on the left looking at Yuqing with high black ponytail in red sweater at right. Between them a monitor displays a plain line chart and big single blue rectangle below it, no characters. Yuqing asks a sincere question with a slight tilt of the head. Neutral daylight office in Tokyo, hands below desk.",
+      "image": "comics/china-05/1.webp",
+      "alt": "佐伯が画面を見せて、張に保存機能を依頼する。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "会議室",
+      "scene": "納期を気にする佐伯が、張の質問に驚いて眉を上げる。",
+      "expression": "佐伯は急な変更を心配する。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "えっ、今から方針を変えたいの？　明日までに動かしたいんだ。"
+        }
+      ],
+      "prompt": "Tight cropped shoulders up portrait. A slightly startled Saeki, mature gray hair and pale blue collared shirt with charcoal jacket, lifted eyebrows, looking across the meeting table in concern. Modern Japanese meeting room, plain light background, no hands.",
+      "image": "comics/china-05/2.webp",
+      "alt": "納期を気にする佐伯が、張の質問に驚いて眉を上げる。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "朝会・張の説明",
+      "scene": "張は真剣な表情で、以前に経験した問題を説明する。",
+      "expression": "表情はまじめで、責める調子はない。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "前の製品で、待ちきれずに二度押した人がいて。同じ記録が二つ残ったんです。"
+        }
+      ],
+      "prompt": "Tight reverse angle of Yuqing speaking with earnest worried eyes, red hair tie, high black ponytail, red sweater over white collar. Softly blurred design studio office window, a small sliver of manager’s shoulder in foreground. No gestures.",
+      "image": "comics/china-05/3.webp",
+      "alt": "張は真剣な表情で、以前に経験した問題を説明する。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "以前の製品の例",
+      "scene": "ノートパソコンの画面に、同じ山と谷が続く折れ線の記録が上下に並んでいる。",
+      "expression": "気づきにくい重複を並べて見せる。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "後で重複を探すのが大変で。今回は、いつ、何を残したいのか確認したくて。"
+        }
+      ],
+      "prompt": "Close detail of the old computer interface. A laptop screen displaying exactly two identical rectangular white data rows one over the other. Each row contains the same small teal zigzag signal trace. Light gray office application with NO numbers, NO characters anywhere. No human, no hands.",
+      "image": "comics/china-05/4.webp",
+      "alt": "ノートパソコンの画面に、同じ山と谷が続く折れ線の記録が上下に並んでいる。",
+      "status": "ready",
+      "revision": "docs/art/review-instruments.txt (bottom right)"
+    },
+    {
+      "number": 5,
+      "place": "会議室・目的の確認",
+      "scene": "佐伯は実演に使う小型の計測器を前に話す。",
+      "expression": "佐伯の表情が和らぐ。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "そうか。実演で残すのは、お客さんが選んだ一件だけ。全部を自動で残すと、説明が難しくなる。"
+        }
+      ],
+      "prompt": "Saeki with swept back gray hair and charcoal jacket looks more relaxed and explains his plan to the edge of Yuqing’s red shirt at right. Low angle across the light wood desk, small silver rectangular measurement instrument with black digital display in foreground. No raised hands.",
+      "image": "comics/china-05/5.webp",
+      "alt": "佐伯は実演に使う小型の計測器を前に話す。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "画面のたたき台",
+      "scene": "保存ボタンの二つの表示案が画面に並ぶ。左は押せるときの青、右は保存中を示すグレー。",
+      "expression": "張が具体案を示す。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "それなら手動のまま、保存中はボタンを押せなくしましょう。二度押しを防げます。"
+        }
+      ],
+      "prompt": "Over Yuqing’s shoulder, black ponytail and red sweater back view. She shows a widescreen monitor with a very clean visual mockup, two identical white panels side by side, a single BRIGHT BLUE RECTANGLE on the left panel, a single GREY RECTANGLE on right. No words or letters or numbers. Focus on display, no hands or gestures.",
+      "image": "comics/china-05/6.webp",
+      "alt": "保存ボタンの二つの表示案が画面に並ぶ。左は押せるときの青、右は保存中を示すグレー。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "二人の打ち合わせ",
+      "scene": "佐伯と張がノートパソコンの前で顔を見合わせ、試す手順を相談する。",
+      "expression": "佐伯は納得し、張はほっとする。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "質問が、やり直そうって話に聞こえて焦ったよ。保存の途中も試せる？"
+        },
+        {
+          "by": "yu",
+          "text": "はい。わざと続けて押してみます。"
+        }
+      ],
+      "prompt": "Friendly two-shot in studio meeting room, sunlight. Yuqing red sweater high ponytail and Saeki gray-haired manager in dark jacket looking at each other with amused relief across a small meeting table, white cups and laptop back. Medium close-up from side, hands behind laptop.",
+      "image": "comics/china-05/7.webp",
+      "alt": "佐伯と張がノートパソコンの前で顔を見合わせ、試す手順を相談する。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "夕方・動作確認",
+      "scene": "張がテスト後の画面を見て、佐伯に結果を伝える。",
+      "expression": "張は晴れやか。佐伯はうれしそう。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "今度は、一件だけ残りました！"
+        },
+        {
+          "by": "saeki",
+          "text": "よし。明日はその動きも見せよう。"
+        }
+      ],
+      "prompt": "Warm end shot over the top of a laptop with blank back panel. Yuqing with high ponytail in vivid red looking down as she beams with satisfaction, Saeki smiles on right in background. Late afternoon Tokyo office windows glowing golden. Tight focus on two faces. No visible hands.",
+      "image": "comics/china-05/8.webp",
+      "alt": "張がテスト後の画面を見て、佐伯に結果を伝える。",
+      "status": "ready"
+    }
+  ]
+}

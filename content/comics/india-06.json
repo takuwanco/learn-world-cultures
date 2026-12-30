@@ -1,0 +1,142 @@
+{
+  "chapter": "india-06",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・実演を終えて",
+      "scene": "実演のあとの会議室。机に残った機器とケースを前に、佐伯がジョエルをねぎらう。",
+      "expression": "佐伯は満足げ。ジョエルは笑って応える。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "お疲れさま。最近、本当によく頑張ってるね。"
+        },
+        {
+          "by": "joel",
+          "text": "ありがとうございます！"
+        }
+      ],
+      "prompt": "Tokyo demonstration room after a product presentation. Joel in teal curly hair and beard, and Saeki in charcoal gray suit and salt and pepper hair smile warmly at each other by a folding table with silver instrument, coiled black cables and open hard case. Projector screen blank, people chest up behind table. No arms raised.",
+      "image": "comics/india-06/1.webp",
+      "alt": "実演のあとの会議室。机に残った機器とケースを前に、佐伯がジョエルをねぎらう。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "帰り道のエレベーター",
+      "scene": "一人になったジョエルが、エレベーターの中でふと考え込む。",
+      "expression": "褒められたうれしさと、小さな迷い。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "でも、準備のことかな。あの不具合を直したことかな……。"
+        }
+      ],
+      "prompt": "Solo tight portrait in modern elevator: Joel in teal collared shirt, curly black hair and tidy short beard gazes thoughtfully upward, mild uncertainty in brown eyes, soft cool reflection in metal wall. Slight fading smile. Face and shoulders only.",
+      "image": "comics/india-06/2.webp",
+      "alt": "一人になったジョエルが、エレベーターの中でふと考え込む。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "翌日・定例の面談",
+      "scene": "ジョエルがノートを開いて佐伯に切り出す。",
+      "expression": "ジョエルは期待を込めて尋ねる。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "昨日の「よく頑張ってる」って、どの仕事のことですか？　次も生かしたいんです。"
+        }
+      ],
+      "prompt": "Next day in a sunlit meeting alcove with a plant. Medium close-up of Joel with friendly questioning eyes in teal in conversation with gray-haired manager in charcoal partly visible from behind at right. Open plain notebook and a pen lying on table. No hands.",
+      "image": "comics/india-06/3.webp",
+      "alt": "ジョエルがノートを開いて佐伯に切り出す。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "実演前の記録",
+      "scene": "机の上に電源の入っていない計測器が二台。横には黒いケーブルがあり、手前のノートには二台の図が描かれている。",
+      "expression": "不具合を再現したときの道具に焦点。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "電源を入れる順番で、表示が止まることを突き止めたよね。あの後のことだよ。"
+        }
+      ],
+      "prompt": "Illustrative flashback to a testing tabletop in Japanese engineering office. Two small digital measuring instruments with tiny dark blank displays and power switches, a coiled black cable and an open pad of sketches showing two boxes, neat and detailed, sunlight. No people, no writing.",
+      "image": "comics/india-06/4.webp",
+      "alt": "机の上に電源の入っていない計測器が二台。横には黒いケーブルがあり、手前のノートには二台の図が描かれている。",
+      "status": "ready",
+      "revision": "docs/art/review-instruments.txt (bottom left)"
+    },
+    {
+      "number": 5,
+      "place": "先週・実演の準備",
+      "scene": "青山が図と二台の計測器を見比べる。機器の画面に波形が浮かび、ジョエルは笑顔で見守る。",
+      "expression": "担当者は集中し、ジョエルは見守る。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "ああ、直した後、青山さんにも試してもらった件ですか？"
+        },
+        {
+          "by": "saeki",
+          "text": "そう。手順を図にしたおかげで、交代しても同じ確認ができた。そこを評価してる。"
+        }
+      ],
+      "prompt": "Flashback after the fix. Mio with chestnut bob and blue blazer looks intently down at two small electronic measurement boxes now on and glowing at the workbench. A sheet with simple tiny sketches of electronic boxes on the desk. Joel in teal watches her with an encouraging smile nearby. Both behind workbench with hands hidden. Airy natural light, modern Tokyo lab.",
+      "image": "comics/india-06/5.webp",
+      "alt": "青山が図と二台の計測器を見比べる。機器の画面に波形が浮かび、ジョエルは笑顔で見守る。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "面談室・次に試したいこと",
+      "scene": "ジョエルが少し前のめりになって希望を話す。",
+      "expression": "自分の得意なことと次の仕事がつながる。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "次は僕がお客さんに説明してみたいです。図を見て、初めて触る人がどこで迷うか知りたい。"
+        }
+      ],
+      "prompt": "Back to private conversation, close low-angle portrait of Joel with short black curls and trim full beard, teal shirt, leaning forward slightly with confident, enthusiastic smile looking at manager. Glass meeting alcove, daylight. No visible hands or arms.",
+      "image": "comics/india-06/6.webp",
+      "alt": "ジョエルが少し前のめりになって希望を話す。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "二人で日程を決める",
+      "scene": "佐伯が自分も同席すると提案する。",
+      "expression": "佐伯が笑顔で背中を押す。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "来週の実演、冒頭を任せよう。私は質問をメモするよ。終わったら一緒に見直そう。"
+        }
+      ],
+      "prompt": "Reverse closeup from Joel’s shoulder, older Japanese manager Saeki with gently swept gray hair in charcoal jacket and pale blue shirt responds with open smile, sunlit office blinds. Small blank calendar on desk. Close up, hands below frame.",
+      "image": "comics/india-06/7.webp",
+      "alt": "佐伯が自分も同席すると提案する。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "翌週・取引先での実演",
+      "scene": "ジョエルが取引先の人の前で、機器を使って説明を始める。横にはノートを開いた佐伯が座っている。",
+      "expression": "ジョエルは緊張しながらも、はっきり話す。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "今日は、最初の一台を一緒に動かしてみましょう。"
+        }
+      ],
+      "prompt": "Wide energetic ending at customer presentation in a bright modern Tokyo meeting room. Focus on Joel curly hair and short beard in teal standing behind a small rectangular electronic measurement box on a desk, confidently talking to attendees (only rear silhouettes at bottom edge). Saeki gray-haired in charcoal sits in background to the side watching with open notebook. Display behind with diagram of instrument but no text, no hands visible.",
+      "image": "comics/india-06/8.webp",
+      "alt": "ジョエルが取引先の人の前で、機器を使って説明を始める。横にはノートを開いた佐伯が座っている。",
+      "status": "ready"
+    }
+  ]
+}
