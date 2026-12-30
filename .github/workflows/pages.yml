@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    outputs:
+      build_type: ${{ steps.source.outputs.build_type }}
     permissions:
       contents: read
       pages: read
@@ -30,6 +32,15 @@ jobs:
           package-manager-cache: false
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
+      # When gh-pages is the source, GitHub's built-in workflow deploys that branch.
+      - name: Check the configured publishing source
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          source_type=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          echo "build_type=$source_type" >> "$GITHUB_OUTPUT"
       - name: Read the existing Pages configuration
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         id: pages
@@ -39,13 +50,13 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
         run: npm run build
       - name: Upload only the generated public files
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: steps.source.outputs.build_type == 'workflow'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist
 
   deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: needs.build.outputs.build_type == 'workflow'
     needs: build
     runs-on: ubuntu-24.04
     permissions:

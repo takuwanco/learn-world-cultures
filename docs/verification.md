@@ -1,6 +1,6 @@
 # 初版の検証記録
 
-2026年12月30日（日本時間）に行ったローカルの確認です。サイトの動作にはテスト用のライブラリを含めていません。
+2026年12月30日（日本時間）に行ったローカルと本番の確認です。サイトの動作にはテスト用のライブラリを含めていません。
 
 ## 内容と配信ファイル
 
@@ -42,8 +42,15 @@ Playwright 1.62.0 から Linux 上の Chromium 156.0.8078.79 と WebKit 26.5 を
 
 - Nu HTML Checker 26.12.22 で HTML と SVG のメッセージは0件でした。同梱CSS検査器では標準の `container-type` と `@container` が未認識で7件の指摘が出ました。Lightning CSS 1.33.0 では警告なく解析され、6件のコンテナクエリが残ること、両ブラウザで `inline-size` が有効で拡大時に配置が切り替わることを確認しました。
 - [GitHub Pages のワークフロー](../.github/workflows/pages.yml)は actionlint 1.7.12 で検査しました。`actions/checkout` v7.0.1、`actions/setup-node` v7.2.0、`actions/configure-pages` v6.0.0、`actions/upload-pages-artifact` v5.0.1、`actions/deploy-pages` v5.0.1 の固定コミットと公式タグを照合しました。
-- GitHubリモートは未設定です。GitHub上のジョブ、環境の権限、公開後のHTTP応答には実行記録がありません。
+- [初版のプルリクエストの検査](https://github.com/takuwanco/learn-world-cultures/actions/runs/52727385614)で、Node.js の準備、`npm ci`、`npm test`、ビルドが成功しました。
+
+## GitHub Pages 本番
+
+- [公開ブランチの初版](https://github.com/takuwanco/learn-world-cultures/commit/6b97bb27dcac8774b775d816a0c3b4b6054ee2b6)には配信ファイル139件と空の `.nojekyll` を配置しました。[GitHub Pages のビルドとデプロイ](https://github.com/takuwanco/learn-world-cultures/actions/runs/52727507905)が成功しました。公開元は `gh-pages` のルートで、HTTPS が有効です。
+- [公開トップ](https://takuwanco.github.io/learn-world-cultures/)と各ファイルを認証なしで個別に取得しました。トップはリダイレクトなしで HTTP 200 を返し、`index.html` と一致しました。全139ファイルのステータスが200で、配信形式が正しく、内容が `BASE_PATH=/learn-world-cultures/` のビルドとバイト単位で一致しました。
+- 本番のHTMLからリンクと画像参照をたどり、内部参照884件（うちページ内の位置指定103件）と全ファイルへの到達を確認しました。外部資料の24 URL はこの配信テストから除外しました。
+- Chrome でトップから中国編の目次、[春節と家族の時間](https://takuwanco.github.io/learn-world-cultures/chapters/china-02.html)へ移動。次の章に進んで戻り、[食事](https://takuwanco.github.io/learn-world-cultures/themes/food.html)から[食べられるものを知る](https://takuwanco.github.io/learn-world-cultures/chapters/india-03.html)を経てインド編の目次に移動しました。中国編第2章とインド編第3章で再読み込み、漫画8コマの画像とCSSの読み込み、会話の開閉を確認しました。
 
 ## 未確認の範囲
 
-端末はブラウザの画面サイズとタッチ設定で再現しました。実機の iOS Safari、Android Chrome や実際のスクリーンリーダーは未確認です。補助的に試した Firefox はこの環境のプロセス制限で起動できず、Chromium の `file://` は管理ポリシーで開けませんでした。ローカルの手順は動作を確認した HTTP 配信にそろえました。本番URLの確認は[引き継ぎ](handoff.md)の手順で行います。
+端末はブラウザの画面サイズとタッチ設定で再現しました。実機の iOS Safari、Android Chrome や実際のスクリーンリーダーは未確認です。補助的に試した Firefox はこの環境のプロセス制限で起動できず、Chromium の `file://` は管理ポリシーで開けませんでした。ローカルの手順は動作を確認した HTTP 配信にそろえました。

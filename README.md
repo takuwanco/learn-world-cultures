@@ -1,5 +1,7 @@
 # 漫画で学ぶ 世界の暮らしと働き方
 
+**[教材を読む](https://takuwanco.github.io/learn-world-cultures/)**　｜　[中国編](https://takuwanco.github.io/learn-world-cultures/countries/china.html)　｜　[インド編](https://takuwanco.github.io/learn-world-cultures/countries/india.html)　｜　[テーマ別一覧](https://takuwanco.github.io/learn-world-cultures/themes.html)
+
 日本で外国出身の同僚や取引先と働く人のための、独立した日本語の静的Web教材です。東京の計測機器メーカーを舞台に、6人の同僚がふるさとの食卓、家族の行事、仕事の進め方を語ります。教材IDは `world-cultures` です。
 
 共通導入1章、中国編6章、インド編6章。各章は8コマの漫画、背景解説、職場で試せる工夫、関連章、参考資料で構成しています。「会話をテキストで読む」では場面と全員の台詞を読めます。国別目次と6つのテーマから同じ章に進めます。
@@ -65,38 +67,50 @@ BASE_PATH=/learn-world-cultures/ npm run preview
 
 サブディレクトリ配置では[トップ](http://127.0.0.1:3000/learn-world-cultures/)、[春節の章](http://127.0.0.1:3000/learn-world-cultures/chapters/china-02.html)、[食事の一覧](http://127.0.0.1:3000/learn-world-cultures/themes/food.html)を直接開き、再読み込みします。相対パス版に戻すには `BASE_PATH` を設定せず `npm run build` を実行します。各ページに実体のある `.html` を生成するため、任意パスを書き換えるルールは必要ありません。
 
-## GitHub Pages で公開する
+## GitHub Pages の更新
 
-現状と公開後の記入欄は[引き継ぎ](docs/handoff.md)にあります。外部への公開に進むときは、公開先の管理者が承認した独立リポジトリを使用してください。公開リポジトリにソースを置く場合は、編集用資料やコミット履歴も閲覧可能です。
+[公開サイト](https://takuwanco.github.io/learn-world-cultures/)の配信元は、このリポジトリの [`gh-pages` ブランチ](https://github.com/takuwanco/learn-world-cultures/tree/gh-pages)のルートです。**Settings → Pages → Build and deployment** では **Deploy from a branch → gh-pages → / (root)** を使います。HTTPS を有効にしています。
 
-1. GitHub で公開先と権限を確認し、`main` を公開元のブランチにします。新規の場合のリポジトリ名は `learn-world-cultures` を想定しています。`git remote -v` で宛先を確認してから、承認済みのリポジトリにコミットを反映します。
-2. リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選びます。Actions の実行が許可され、`github-pages` 環境へ `main` からデプロイできることを確認します。
-3. 以後の `main` への push で[公開ワークフロー](.github/workflows/pages.yml)が始まります。設定前に最初の push を済ませた場合、設定後に **Actions → Verify and publish the reader → Run workflow** で `main` を選んで実行します。
-4. `build` で検査し、`actions/configure-pages` の `base_path` から実際の配置パスを組み立て、`dist/` だけをアップロードします。`deploy` ジョブが `pages: write`、`id-token: write` を使い、`github-pages` 環境に反映します。`main` 宛てプルリクエストでは検査とビルドだけを行います。
-5. `deploy` の成功後、環境に表示された実際の `page_url` でトップ、国別、テーマ別、章への直リンクと再読み込みを確認します。URLと実行記録を[引き継ぎ](docs/handoff.md)に追記します。まなび日和からは確定したトップURLへの通常の外部リンクを想定しています。
+原稿、画像、生成処理は `main` で管理します。作業ブランチからプルリクエストを作り、[検証ワークフロー](.github/workflows/pages.yml)の成功を確認してマージします。`main` の更新だけでは公開中の教材は変わりません。
 
-設定の根拠は GitHub 公式の[Pages の概要](https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages)、[公開元の設定](https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)、[カスタムワークフロー](https://docs.github.com/ja/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)です。利用する Actions はワークフロー内でコミットに固定しています。
+### 公開用ファイルを反映する
 
-### ソースZIPから新しいリポジトリに移す場合
-
-すでに Git 管理されている作業ディレクトリでは初期化を省きます。ZIPには `.git` の履歴を含めていません。展開後は `.github/workflows/pages.yml`、`.node-version` などドットで始まるファイルも使います。新しいフォルダでテストを終え、公開予定のファイルだけがそろっていることを確認して初期化します。
+次の例は、マージ済みの `main` から公開する場合の手順です。新しい一時ディレクトリで配信用のブランチを準備します。古いファイルを残さず、`dist/` の中身と Jekyll を使わないための空の `.nojekyll` だけを配置します。
 
 ```sh
-git init -b main
-git add .gitattributes .gitignore .node-version .github AGENTS.md README.md assets content docs package.json package-lock.json scripts templates
-git diff --cached --check
-git status --short
-git commit -m "Add the illustrated course and GitHub Pages workflow"
+git switch main &&
+git pull --ff-only origin main &&
+git status --short &&
+npm ci --ignore-scripts --no-audit --no-fund &&
+npm test &&
+BASE_PATH=/learn-world-cultures/ npm run build
 ```
 
-GitHubで作成した**空のリポジトリ**へ送るときは、事前に承認した Git のURLを `REPOSITORY_URL` に設定します。次の例は `origin` がまだ登録されていない場合用です。すでにコミットのある公開先へは先方の履歴を取り込み、差分を確認してから反映してください。
+作業ツリーがクリーンで、検査とビルドが成功したことを確認します。
 
 ```sh
-git remote add origin "$REPOSITORY_URL"
-git remote -v
+site=$(mktemp -d) &&
+git clone --no-checkout --single-branch --branch gh-pages https://github.com/takuwanco/learn-world-cultures.git "$site" &&
+cp -R dist/. "$site/" &&
+touch "$site/.nojekyll" &&
+git -C "$site" add -A &&
+git -C "$site" diff --cached --stat
 ```
 
-宛先と公開範囲を確認後、`git push -u origin main` で送ります。`main` への push は公開ワークフローの起動条件です。
+差分がなければ公開作業は不要です。意図した変更だけが含まれていることを確認してから、公開権限のあるアカウントで反映します。
+
+```sh
+git -C "$site" commit -m "教材の配信ファイルを更新" &&
+git -C "$site" push origin gh-pages
+```
+
+GitHub の [Actions](https://github.com/takuwanco/learn-world-cultures/actions) で `pages build and deployment` の成功を確認します。トップ、国別目次、テーマ一覧から各章を開き、直リンクでの再読み込み、漫画と会話の表示を確認します。[引き継ぎ](docs/handoff.md)にリンク先と初版の検証結果があります。
+
+### 公開方式を変更する場合
+
+管理者が公開元を **GitHub Actions** に変更し、`github-pages` 環境で `main` からのデプロイを許可した場合は、同じワークフローが `main` の更新または手動実行で `dist/` を直接公開します。ブランチ公開中はこのデプロイをスキップし、二重に公開しません。
+
+GitHub 公式資料　[Pages の概要](https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages) · [公開元の設定](https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [カスタムワークフロー](https://docs.github.com/ja/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
 ## ファイル案内
 

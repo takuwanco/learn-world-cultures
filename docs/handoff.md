@@ -1,6 +1,6 @@
 # 引き継ぎ　漫画で学ぶ 世界の暮らしと働き方
 
-2026年12月30日（日本時間）時点。**全13章の本文・台本・作画・実装が完成。GitHub Pages は未公開です。**
+2026年12月30日（日本時間）時点。**[全13章をGitHub Pagesで公開しました](https://takuwanco.github.io/learn-world-cultures/)。**
 
 ## まなび日和からリンクするための情報
 
@@ -10,10 +10,10 @@
 | 短い紹介 | 中国とインドにゆかりのある同僚と、家族の食卓や祝祭、仕事の進め方を語る全13話。漫画と解説から、職場で相手の希望を聞くヒントを探します。 |
 | 対象 | 日本で外国出身の同僚・取引先と働く成人。予備知識は不要 |
 | 教材ID | `world-cultures` |
-| リポジトリ | ローカルに `learn-world-cultures` を作成。ブランチは `main`。GitHub の所有者・リモートURL・公開権限は未確定 |
-| 本番URL | 未公開。デプロイ成功後の `page_url` をここに記録する |
-| GitHub Actions | [ワークフロー](../.github/workflows/pages.yml)は作成済み。GitHub上での実行はまだない |
-| リンク方式 | 公開後のトップURLへの通常の外部リンク。IDや利用者情報の受け渡しは不要 |
+| リポジトリ | [takuwanco/learn-world-cultures](https://github.com/takuwanco/learn-world-cultures)（公開）。ソースは `main`、配信は `gh-pages` のルート |
+| 本番URL | [https://takuwanco.github.io/learn-world-cultures/](https://takuwanco.github.io/learn-world-cultures/) |
+| GitHub Actions | [初版のテストとビルド](https://github.com/takuwanco/learn-world-cultures/actions/runs/52727385614)、[Pagesの公開](https://github.com/takuwanco/learn-world-cultures/actions/runs/52727507905)が成功 |
+| リンク方式 | 上記の末尾にスラッシュがあるトップURLへの通常の外部リンク。IDや利用者情報の受け渡しは不要 |
 
 まなび日和本体やほかの教材は変更していません。クラウドの本人限定プレビューとローカルのアドレスは本番のリンク先に使いません。
 
@@ -32,14 +32,10 @@
 - クリーンなローカルクローンで `npm ci`、`npm test`、編集表の再生成、3種類の配置でのビルドを確認しました。出力はそれぞれ照合用ビルドと全ファイルが一致しました。
 - 全24ページの到達、画像、章への直リンク、再読み込み、前後移動、戻る・進む、テーマ選択、キーボード、タッチ相当、文字の拡大を確認しました。作画は腕や手を含めて点検しました。
 - Chromium と WebKit のブラウザ検証はPC・タブレット・スマートフォン相当の画面試験です。実機、実際の読み上げソフト、Firefox、管理環境での `file://` 直開きは未確認です。
-- `actionlint` と公式アクションの参照先を確認しました。GitHub上のCIやデプロイ、公開URLでの応答は未確認です。[検証記録](verification.md)に方法と制約があります。
+- 本番URLをログインなしで開き、全139ファイルの内容と内部参照884件を確認しました。Chrome で中国編第2章から「食事」の一覧を経てインド編第3章へ進み、両章で再読み込みと会話の開閉を確認しました。[検証記録](verification.md)に詳細があります。
 
-## 公開を再開する手順
+## 次回の更新
 
-1. 公開先となる独立リポジトリと権限を確定します。公開リポジトリの場合はソースと編集用の資料も閲覧可能になるため、公開範囲を確認します。
-2. [README の公開手順](../README.md)に従い、GitHub Pages の公開元を GitHub Actions に設定します。承認した宛先の `main` に反映し、必要なら `main` を指定して手動実行します。アップロードするのは `dist/` だけです。
-3. `build` と `deploy` の成功を確認し、GitHubのリポジトリURL、実行記録、実際の `page_url` を上表に追記します。
-4. 本番でトップから中国編第2章・インド編第3章を開き、URLを直接開き直してCSSと画像を確認します。スマートフォン実機では縦スクロール、拡大、タップ、会話の開閉を確認します。
-5. ポータル管理者には、動作確認した本番トップURL、上のリンク名と紹介文を伝えます。ポータルへの設置作業は今回の範囲外です。
+[README の手順](../README.md)に従い、更新した `main` から生成した配信物を `gh-pages` に反映します。今回の公開は完了しています。ポータルへのリンク設置は今回の範囲外です。
 
 更新時は[編集ガイド](content-guide.md)、[人物設定表](characters.md)、[漫画制作手順](manga-production.md)、[画像対応表](panel-map.md)を使用してください。
