@@ -5,7 +5,8 @@ import { loadData, validateBase } from './data.mjs'
 import { validate } from './validate.mjs'
 import { route } from '../templates/layout.mjs'
 import { chapterPage } from '../templates/chapter.mjs'
-import { homePage, aboutPage, countryPage, themesPage } from '../templates/catalog.mjs'
+import { homePage, aboutPage, countriesPage, countryPage } from '../templates/catalog.mjs'
+import { matchingChapters, themesPage } from '../templates/themes.mjs'
 
 export function pages(d, base) {
   const result = new Map()
@@ -15,9 +16,14 @@ export function pages(d, base) {
   }
   add(route.home, homePage(d, base))
   add(route.about, aboutPage(d, base))
-  add(route.themes, themesPage(d, null, base))
-  for (const t of d.themes) add(route.theme(t.id), themesPage(d, t, base))
+  add(route.countries, countriesPage(d, base))
   for (const k of d.countries) add(route.course(k.id), countryPage(d, k, base))
+  for (const country of [null, ...d.countries]) {
+    for (const theme of [null, ...d.themes]) {
+      if (!matchingChapters(d, theme, country).length) continue
+      add(route.browse(theme?.id, country?.id), themesPage(d, theme, base, country))
+    }
+  }
   for (const c of d.chapters) add(route.chapter(c.id), chapterPage(d, c, base))
   return result
 }
@@ -99,5 +105,9 @@ export function build(data, { base = '', out = 'dist', strict = true } = {}) {
 }
 if (import.meta.main) {
   const draft = process.argv.includes('--draft')
-  build(loadData(), { base: process.env.BASE_PATH || '', out: draft ? 'stage' : 'dist', strict: !draft })
+  build(loadData(), {
+    base: process.env.BASE_PATH || '',
+    out: draft ? 'stage' : 'dist',
+    strict: !draft,
+  })
 }

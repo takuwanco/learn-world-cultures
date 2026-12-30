@@ -1,16 +1,16 @@
 # 漫画で学ぶ 世界の暮らしと働き方
 
-**[教材を読む](https://takuwanco.github.io/learn-world-cultures/)**　｜　[中国編](https://takuwanco.github.io/learn-world-cultures/countries/china.html)　｜　[インド編](https://takuwanco.github.io/learn-world-cultures/countries/india.html)　｜　[テーマ別一覧](https://takuwanco.github.io/learn-world-cultures/themes.html)
+**[教材を読む](https://takuwanco.github.io/learn-world-cultures/)**　｜　[国から探す](https://takuwanco.github.io/learn-world-cultures/countries.html)　｜　[中国編](https://takuwanco.github.io/learn-world-cultures/countries/china.html)　｜　[インド編](https://takuwanco.github.io/learn-world-cultures/countries/india.html)　｜　[テーマ別一覧](https://takuwanco.github.io/learn-world-cultures/themes.html)
 
 日本で外国出身の同僚や取引先と働く人のための、独立した日本語の静的Web教材です。東京の計測機器メーカーを舞台に、6人の同僚がふるさとの食卓、家族の行事、仕事の進め方を語ります。教材IDは `world-cultures` です。
 
-共通導入1章、中国編6章、インド編6章。各章は8コマの漫画、背景解説、職場で試せる工夫、関連章、参考資料で構成しています。「会話をテキストで読む」では場面と全員の台詞を読めます。国別目次と6つのテーマから同じ章に進めます。
+共通導入1章、中国編6章、インド編6章。各章は8コマの漫画、背景解説、職場で試せる工夫、関連章、参考資料で構成しています。「会話をテキストで読む」では場面と全員の台詞を読めます。国別目次から順に読んだり、国と6つのテーマを組み合わせて探したりできます。絞り込んだ一覧もURLで共有できます。
 
 ![張、ジョエル、ミーラが同じテーブルを囲む教材の表紙](assets/illustrations/cover.webp)
 
 ## ダウンロードしたファイルを読む
 
-納品時の `learn-world-cultures-site.zip` には配信用の139ファイルが入っています。展開先の `index.html` と `assets/`、`chapters/`、`countries/`、`themes/` などを一緒に置いてください。手元でHTTP表示する場合は、Python 3 があれば展開した `index.html` のあるフォルダで次のコマンドを使えます。
+納品時の `learn-world-cultures-site.zip` には配信用の153ファイルが入っています。展開先の `index.html` と `assets/`、`chapters/`、`countries/`、`themes/` などを一緒に置いてください。手元でHTTP表示する場合は、Python 3 があれば展開した `index.html` のあるフォルダで次のコマンドを使えます。
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1

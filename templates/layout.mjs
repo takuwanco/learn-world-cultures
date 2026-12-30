@@ -10,10 +10,16 @@ export const esc = s =>
 export const route = {
   home: 'index.html',
   about: 'about.html',
+  countries: 'countries.html',
   themes: 'themes.html',
   course: id => `countries/${id}.html`,
   chapter: id => `chapters/${id}.html`,
   theme: id => `themes/${id}.html`,
+  browse: (themeId, countryId) => {
+    if (!countryId) return themeId ? route.theme(themeId) : route.themes
+    const path = `themes/countries/${countryId}`
+    return themeId ? `${path}/${themeId}.html` : `${path}.html`
+  },
 }
 export const paint = c => 'tone-' + (c.color || 'blue')
 export const sectionTitle = (symbol, text) =>
@@ -26,7 +32,7 @@ export const badge = (data, c) => {
 
 // Relative paths also let the extracted site open directly from disk.
 export function layout(data, file, base, current) {
-  const { site, countries } = data
+  const { site } = data
   const prefix = base || '../'.repeat(file.split('/').length - 1) || './'
   const url = p => esc(prefix + p)
   const image = (src, alt, width, height, loading = 'lazy', cls = '') =>
@@ -37,8 +43,9 @@ export function layout(data, file, base, current) {
     `<a href="${url(path)}"${current === section ? ' aria-current="' + (file === path ? 'page' : 'location') + '"' : ''}>${symbol ? icon(symbol) : ''}${compact ? `<span class="wide-label">${esc(name)}</span><span class="compact-label">${esc(compact)}</span>` : esc(name)}</a>`
   const menu = [
     navLink(route.home, 'トップ', 'home'),
-    ...countries.map(c => navLink(route.course(c.id), c.name, c.id)),
-    navLink(route.themes, 'テーマ別一覧', 'themes', 'grid'),
+    navLink(route.countries, '国から探す', 'countries', 'globe', '国別'),
+    navLink(route.themes, 'テーマから探す', 'themes', 'grid', 'テーマ別'),
+    navLink(route.about + '#people', '登場人物', 'people', 'talk'),
     navLink(route.about, 'この教材について', 'about', 'info', '教材案内'),
   ].join('')
   const brand = `<a class="brand" href="${url(route.home)}" aria-label="${esc(site.title)} トップ">${image('icon.svg', '', 64, 64, 'eager')}<span>${site.nameParts.map(s => `<span class="word">${esc(s)}</span>`).join('')}</span></a>`
