@@ -1,0 +1,169 @@
+{
+  "chapter": "common-01",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・開発室の朝",
+      "scene": "青山が新しいチームの顔合わせで小さな紙袋を開ける。",
+      "expression": "青山は少し照れつつ笑顔。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "デザイン担当の青山です。まずは、故郷の松本から届いたものを一つ。"
+        }
+      ],
+      "prompt": "A morning in a bright Tokyo engineering design studio. Mio with chestnut bob and blue blazer smiling slightly shyly while looking down at an open small unbranded brown paper bag on the meeting table. Side view, indoor plants, friendly sunlight and windows. Her hands behind the bag.",
+      "image": "comics/common-01/1.webp",
+      "alt": "青山が新しいチームの顔合わせで小さな紙袋を開ける。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "机の上",
+      "scene": "焼き目のついた丸いおやきが皿に並ぶ。半分に割った一つから緑色の具がのぞく。",
+      "expression": "焼き目と中身が目を引く。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "あ、その丸いの、何が入ってるんですか？"
+        },
+        {
+          "by": "mio",
+          "text": "おやきです。これは野沢菜。私は、なすが一番好きなんですけどね。"
+        }
+      ],
+      "prompt": "Food detail only. Close-up two round slightly flattened Japanese oyaki dumplings with a toasted light brown top, on brown paper with a third bun torn in half showing minced dark green Japanese nozawana greens inside, ceramic tea cup, daylight wooden table. No people.",
+      "image": "comics/common-01/2.webp",
+      "alt": "焼き目のついた丸いおやきが皿に並ぶ。半分に割った一つから緑色の具がのぞく。",
+      "status": "ready",
+      "evidence": [
+        "nagano.oyaki"
+      ]
+    },
+    {
+      "number": 3,
+      "place": "顔合わせ",
+      "scene": "赤いニットの張が青山に身を寄せ、なすの話で表情をほころばせる。",
+      "expression": "食べ物の話で張の緊張がほどける。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "私もなす派です！　成都出身の張です。検査画面を作っています。"
+        },
+        {
+          "by": "mio",
+          "text": "ご家族とも、よく料理の話を？"
+        }
+      ],
+      "prompt": "Candid close-up of Yuqing in crimson sweater over crisp collar, ponytail, leans forward with lively smile while talking to Mio in cobalt blazer whose shoulder and side of bob are visible in foreground. Modern Japanese meeting room.",
+      "image": "comics/common-01/3.webp",
+      "alt": "赤いニットの張が青山に身を寄せ、なすの話で表情をほころばせる。",
+      "status": "ready",
+      "revision": "docs/art/review-common.txt の第1コマ。顔を中心に再制作。"
+    },
+    {
+      "number": 4,
+      "place": "張の思い出・成都",
+      "scene": "成都の台所。赤い灯籠の下で、張と母がなすの料理を用意しながら笑っている。",
+      "expression": "母と顔を見合わせる張はくつろいだ表情。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "ええ。母から電話が来ると、四川のことばで『今日は何食べた？』って。春節に一緒に料理するのが楽しみで。"
+        }
+      ],
+      "prompt": "Warm memory. Cozy modern Chinese kitchen at Lunar New Year lit by a single red lantern. Yuqing high ponytail in red and white collar with cream apron under her smiling face, side by side with her mother, late 50s, short wavy dark gray bob and plum sweater, green apron. Preparing a family meal, steam and bowl of eggplants in foreground. Both laugh spontaneously. Faces the focus.",
+      "image": "comics/common-01/4.webp",
+      "alt": "成都の台所。赤い灯籠の下で、張と母がなすの料理を用意しながら笑っている。",
+      "status": "ready",
+      "evidence": [
+        "spring.reunion"
+      ]
+    },
+    {
+      "number": 5,
+      "place": "東京・会議室",
+      "scene": "黄色い服のミーラが、張の話を聞いて笑う。",
+      "expression": "ミーラは親しみを込めて笑う。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "うちの母も同じことを聞きます！　試験担当のミーラです。アーメダバードから来ました。"
+        },
+        {
+          "by": "yu",
+          "text": "お母さんとは何語で？"
+        }
+      ],
+      "prompt": "Back in sunlit Tokyo office meeting room. A warm close-up, Meera in yellow prominent on right laughs in recognition looking toward Yuqing at left in red. Plants, notebooks and bright window, daylight. Both at table.",
+      "image": "comics/common-01/5.webp",
+      "alt": "黄色い服のミーラが、張の話を聞いて笑う。",
+      "status": "ready",
+      "revision": "docs/art/review-common.txt の第2コマ。顔を中心に再制作。"
+    },
+    {
+      "number": 6,
+      "place": "ミーラの隣で",
+      "scene": "ミーラが隣のジョエルに話を振る。ジョエルは笑って自分の故郷を紹介する。",
+      "expression": "二人は互いの話にうなずく。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "グジャラート語です。ジョエルさんの家は？"
+        },
+        {
+          "by": "joel",
+          "text": "マラヤーラム語です。僕は南のコーチ出身で、計測器の制御を担当します。"
+        }
+      ],
+      "prompt": "Side two-shot of Meera on left and Joel on right in teal shirt smiling and introducing himself, at a light wood table inside a bright Japanese product design studio. Daylight through windows. Joel is speaking and facing Meera. No food.",
+      "image": "comics/common-01/6.webp",
+      "alt": "ミーラが隣のジョエルに話を振る。ジョエルは笑って自分の故郷を紹介する。",
+      "status": "ready",
+      "revision": "docs/art/review-common.txt の第3コマ。顔を中心に再制作。"
+    },
+    {
+      "number": 7,
+      "place": "コーチの家族の写真",
+      "scene": "コーチの家。窓辺で赤い星の飾りが光り、ジョエルと父が魚料理を前に笑っている。",
+      "expression": "二人は楽しそうに笑う。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "クリスマスに帰ると、父が必ず魚料理を作ってくれます。"
+        },
+        {
+          "by": "mio",
+          "text": "あ、後ろの星、もしかして手作りですか？"
+        }
+      ],
+      "prompt": "Fond flashback to a Christmas meal in Kochi Kerala. At right Joel in teal with his father, older Indian man in his sixties salt and pepper curly hair and mustache in cream button down shirt, at left, laughing at a wooden table at home. A prominent glowing hanging red five-point paper Christmas star in window near green palm leaves outside. A bowl of pale yellow fish curry. Warm twilight. Two people only.",
+      "image": "comics/common-01/7.webp",
+      "alt": "コーチの家。窓辺で赤い星の飾りが光り、ジョエルと父が魚料理を前に笑っている。",
+      "status": "ready",
+      "evidence": [
+        "festivals.christmas"
+      ]
+    },
+    {
+      "number": 8,
+      "place": "東京・顔合わせのあと",
+      "scene": "色紙を広げた机で青山、ミーラ、張が顔を上げ、ジョエルの話に聞き入る。",
+      "expression": "三人が笑い合う。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "ええ、僕の担当です。折り方なら教えられますよ。"
+        },
+        {
+          "by": "mio",
+          "text": "ぜひ！　次の休憩に、この紙でやってみませんか？"
+        }
+      ],
+      "prompt": "Back in Tokyo. Medium wide three women Mio in cobalt with short brown bob at center, Meera golden shirt and long braid at left and Yuqing red sweater and high ponytail at right all seated at studio meeting table, smiling curiously towards Joel out of frame. A few sheets of blank colorful paper and white cups on table. Modern lounge with city and spring leaves. Only three women.",
+      "image": "comics/common-01/8.webp",
+      "alt": "色紙を広げた机で青山、ミーラ、張が顔を上げ、ジョエルの話に聞き入る。",
+      "status": "ready"
+    }
+  ]
+}

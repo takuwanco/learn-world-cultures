@@ -1,0 +1,168 @@
+{
+  "chapter": "china-01",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・昼休み",
+      "scene": "張のガラスの弁当箱には麻婆豆腐とご飯。陳の弁当箱には青菜炒めとご飯。青山が香りに気づく。",
+      "expression": "青山は好奇心いっぱい。張はうれしそう。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "いい香り！　張さん、それ、麻婆豆腐？"
+        },
+        {
+          "by": "yu",
+          "text": "はい。昨日、母に電話しながら作ったんです。"
+        }
+      ],
+      "prompt": "Sunlit Tokyo office lounge. Mio in cobalt blazer at left leaning forward curiously, Yuqing in red with black high ponytail at center talks, Kai with round spectacles and sage shirt seated right, all looking down at two neat open glass lunch boxes (mapo tofu and stir-fried leafy greens with rice) on table. Chest-up side view, all three.",
+      "image": "comics/china-01/1.webp",
+      "alt": "張のガラスの弁当箱には麻婆豆腐とご飯。陳の弁当箱には青菜炒めとご飯。青山が香りに気づく。",
+      "status": "ready",
+      "revision": "docs/art/review-bento.txt (top left)"
+    },
+    {
+      "number": 2,
+      "place": "張の弁当",
+      "scene": "張の弁当のアップ。白いご飯の隣で豆腐に赤いソースがからみ、ねぎが散っている。",
+      "expression": "湯気と彩りのある料理のアップ。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "赤い！　舌がしびれるほど辛いんですか？"
+        },
+        {
+          "by": "yu",
+          "text": "見た目ほどじゃないですよ。辛さも花椒（ホアジャオ）も控えめです。"
+        }
+      ],
+      "prompt": "Detailed food closeup only, enticing mapo tofu with little white tofu cubes in red sauce with finely minced meat, green scallions, little Sichuan pepper, a separate portion of rice. Neat rectangular glass Japanese lunch container, chopsticks set to the side, wood table closeup. No people.",
+      "image": "comics/china-01/2.webp",
+      "alt": "張の弁当のアップ。白いご飯の隣で豆腐に赤いソースがからみ、ねぎが散っている。",
+      "status": "ready",
+      "evidence": [
+        "china.cooking",
+        "china.pepper"
+      ]
+    },
+    {
+      "number": 3,
+      "place": "成都・張の思い出",
+      "scene": "四川の市場で唐辛子や花椒を盛ったかごを前に、張と母が顔を見合わせて笑う。",
+      "expression": "色の鮮やかな市場。張が目を輝かせる。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "成都で母と市場に行くと、調味料屋さんの前でいつも長話になるんです。"
+        },
+        {
+          "by": "kai",
+          "text": "味の相談？"
+        }
+      ],
+      "prompt": "Daydream of a lively Chengdu spice market under canvas awnings. Wide environmental shot at a stall, large woven baskets of red dried chilies, brown Sichuan peppercorns and star anise in foreground. Yuqing her high ponytail and red top and her older mother with short curly gray hair in plum stand behind aromatics smiling at the stall, no readable signs. Focus on the street atmosphere.",
+      "image": "comics/china-01/3.webp",
+      "alt": "四川の市場で唐辛子や花椒を盛ったかごを前に、張と母が顔を見合わせて笑う。",
+      "status": "ready",
+      "revision": "docs/art/review-bento.txt (top right)"
+    },
+    {
+      "number": 4,
+      "place": "東京・休憩室",
+      "scene": "東京で、張が陳の弁当をのぞき込む。ご飯の隣に青々とした野菜が見える。",
+      "expression": "二人で笑い、張は身を乗り出す。",
+      "dialogue": [
+        {
+          "by": "yu",
+          "text": "半分は近所のうわさ話。陳さんの青菜は、いつも色がきれいですね。"
+        }
+      ],
+      "prompt": "Back in Tokyo bright office lunchroom. Close three-quarter view of Yuqing at right with high ponytail and red knit laughing playfully, looking down toward green vegetables in open glass lunch box beside Kai in green and glasses at left. Both smiling. Hands below table.",
+      "image": "comics/china-01/4.webp",
+      "alt": "東京で、張が陳の弁当をのぞき込む。ご飯の隣に青々とした野菜が見える。",
+      "status": "ready",
+      "revision": "docs/art/review-bento.txt (bottom left)"
+    },
+    {
+      "number": 5,
+      "place": "広州・陳の実家",
+      "scene": "陳の父が火にかけた中華鍋で青菜を手早く炒める。",
+      "expression": "父のまなざしは真剣。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "広州の父に教わりました。青菜を入れたら手早く、って。"
+        }
+      ],
+      "prompt": "Flashback in a tidy contemporary home kitchen in Guangzhou, city apartments outside. Kai’s 62-year-old father, short graying hair and glasses in white short sleeved shirt and blue apron. Waist up, in profile, focused at a black wok full of sizzling bright leafy greens on a gas range. One hand naturally holding a single long metal spatula and the other out of frame. Thin curls of steam, lively movement.",
+      "image": "comics/china-01/5.webp",
+      "alt": "陳の父が火にかけた中華鍋で青菜を手早く炒める。",
+      "status": "ready",
+      "evidence": [
+        "china.cooking"
+      ]
+    },
+    {
+      "number": 6,
+      "place": "台所の一皿",
+      "scene": "にんにくと青菜の炒め物の上に、赤い唐辛子の輪切りがのっている。",
+      "expression": "つやと歯ごたえを感じさせる寄り。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "家で食べるときは、僕の分だけ唐辛子も足します。"
+        },
+        {
+          "by": "yu",
+          "text": "辛いのは、私より陳さんのほうがずっと得意。"
+        }
+      ],
+      "prompt": "Extremely appetizing close-up of only a white oval porcelain plate full of glossy green stir-fried choy sum, minced garlic, three little slices of red chilli, tiny side plate with extra chili. Light wood counter. No people, no hands.",
+      "image": "comics/china-01/6.webp",
+      "alt": "にんにくと青菜の炒め物の上に、赤い唐辛子の輪切りがのっている。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "東京・ランチの続き",
+      "scene": "青山が陳の方に身を乗り出し、広州を訪れたらと想像して尋ねる。",
+      "expression": "旅を想像する青山。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "じゃあ、私が広州に行ったら、陳さんのおすすめは？"
+        },
+        {
+          "by": "kai",
+          "text": "朝の市場かな。父が買う青菜、季節で変わるんです。"
+        }
+      ],
+      "prompt": "Candid reverse two-shot back in modern Tokyo office lounge. Mio with chestnut bob blue blazer on left smiling speaking to Kai on right in sage shirt and glasses. Two colleagues seated angled toward each other chatting over lunch. Indoor curtain of green plants, big windows.",
+      "image": "comics/china-01/7.webp",
+      "alt": "青山が陳の方に身を乗り出し、広州を訪れたらと想像して尋ねる。",
+      "status": "ready",
+      "revision": "docs/art/review-bento.txt (bottom right)"
+    },
+    {
+      "number": 8,
+      "place": "広州・陳が思い描く朝市",
+      "scene": "朝の光が差す市場に新鮮な葉物野菜が並ぶ。",
+      "expression": "青菜のみずみずしさと朝の明るさ。",
+      "dialogue": [
+        {
+          "by": "mio",
+          "text": "食べに行く前に、買い物からかあ。"
+        },
+        {
+          "by": "kai",
+          "text": "ええ。うちも、立ち話が長いですよ。"
+        }
+      ],
+      "prompt": "Full environmental closing image: atmospheric sunny morning vegetable market in Guangzhou with pale arcade architecture, covered awnings, distant cyclists, rows of wicker baskets brimming with luminous green choy sum and bok choy in foreground under soft sunlight. Wide perspective captures the morning atmosphere. No prominent people or lettering.",
+      "image": "comics/china-01/8.webp",
+      "alt": "朝の光が差す市場に新鮮な葉物野菜が並ぶ。",
+      "status": "ready"
+    }
+  ]
+}

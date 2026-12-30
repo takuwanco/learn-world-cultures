@@ -1,0 +1,321 @@
+[
+  {
+    "id": "S01",
+    "title": "GitHub Pages とは",
+    "publisher": "GitHub Docs",
+    "url": "https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "静的サイトの配信とプロジェクトの既定配置。",
+    "locator": "概要、サイトの種類、データ コレクション",
+    "links": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S01b",
+    "title": "GitHub Pages サイトの発行ソースの構成",
+    "publisher": "GitHub Docs",
+    "url": "https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "リポジトリの設定と公開元。",
+    "locator": "カスタム GitHub Actions ワークフローからの公開",
+    "links": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S01c",
+    "title": "GitHub ページでのカスタム ワークフローの使用",
+    "publisher": "GitHub Docs",
+    "url": "https://docs.github.com/ja/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "Pages用成果物・ジョブ権限。",
+    "locator": "configure-pages、upload-pages-artifact、deploy-pages",
+    "links": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S02",
+    "title": "Welcome to China — Food Culture",
+    "publisher": "中国国家移民管理局",
+    "url": "https://www.nia.gov.cn/2022en/files/basic-html/page30.html",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "訪中者向けの地域料理の紹介。各家庭の好みを調べた資料ではない。",
+    "locator": "冊子 p.30「China’s Food Culture」「Sichuan Cuisine」「Cantonese Cuisine」",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S04",
+    "title": "毛新華「グローバル時代に欠かせない相互理解の技術をきわめる」",
+    "publisher": "神戸学院大学『學報.net』in Focus",
+    "url": "https://www.kobegakuin.ac.jp/gakuho-net/infocus/2018/12.html",
+    "published": "2018年12月",
+    "survey": null,
+    "scope": "社会心理学・文化心理学の研究者による解説。対人スキルや研修の例を紹介した記事。",
+    "locator": "「察する日本人、つながる中国人」「トレーニングで伸びる対人スキル」",
+    "links": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S05",
+    "title": "辻周吾「日本企業における中国人従業員の人的資源管理に関する一考察―中国人従業員へのインタビュー調査から」",
+    "publisher": "アジア経営学会『アジア経営研究』27巻、pp.83–95",
+    "url": "https://www.jstage.jst.go.jp/article/jamsjsaam/27/0/27_83/_article/-char/ja",
+    "published": "2021年刊、J-STAGE公開 2022年5月31日",
+    "survey": "2017年9月〜2018年10月",
+    "scope": "日本国内の日本企業（製造業20社）に勤める中国人従業員30人。いずれも35歳以下。転職エージェント経由で選定。日本人上司への聞き取りは含まない。",
+    "locator": "pp.85–86（対象・方法）、88–90（昇進・昇給）、91–94（指示への意見、考察と提言）",
+    "links": [
+      [
+        "論文PDF",
+        "https://www.jstage.jst.go.jp/article/jamsjsaam/27/0/27_83/_pdf/-char/ja"
+      ]
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S06",
+    "title": "Inclusion of Languages in Eighth Schedule",
+    "publisher": "インド内務省・連邦議会下院 質問第118号への回答",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS118_ieYxjc.pdf?source=lsapps",
+    "published": "2025年2月11日回答",
+    "survey": null,
+    "scope": "回答時点で憲法第8附則に掲げる言語についての政府答弁。母語人口の統計ではない。",
+    "locator": "PDF p.2、回答本文 (a)–(c) 第1段落",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S07",
+    "title": "Religion in India: Tolerance and Segregation",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religious-landscape-study/2021/06/29/religion-in-india-tolerance-and-segregation/",
+    "published": "2021年6月29日",
+    "survey": "2019年11月17日〜2020年3月23日",
+    "scope": "インドの26州・3連邦直轄領に住む18歳以上の成人29,999人に対する対面調査。施設入所者は除く。日本在住者の調査ではない。",
+    "locator": "概要・How we did this、Appendix A: Methodology 冒頭",
+    "links": [
+      [
+        "調査方法",
+        "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/"
+      ]
+    ],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S07b",
+    "title": "Religious practices（第7章）",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2021/06/29/religious-practices-2/",
+    "published": "2021年6月29日",
+    "survey": "2019年11月17日〜2020年3月23日",
+    "scope": "インドの26州・3連邦直轄領に住む18歳以上の成人29,999人に対する対面調査。施設入所者は除く。日本在住者の調査ではない。",
+    "locator": "家庭での宗教実践、祈りの頻度、礼拝の場への訪問",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S07c",
+    "title": "Diversity and pluralism（第2章）",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/",
+    "published": "2021年6月29日",
+    "survey": "2019年11月17日〜2020年3月23日",
+    "scope": "インドの26州・3連邦直轄領に住む18歳以上の成人29,999人に対する対面調査。施設入所者は除く。日本在住者の調査ではない。",
+    "locator": "「One-in-five Muslims in India participate in celebrations of Diwali」節。行事への参加の自己申告。",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S08",
+    "title": "Religion and food（第10章）",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religious-landscape-study/2021/06/29/religion-and-food/",
+    "published": "2021年6月29日",
+    "survey": "2019年11月17日〜2020年3月23日",
+    "scope": "インドの26州・3連邦直轄領に住む18歳以上の成人29,999人に対する対面調査。施設入所者は除く。日本在住者の調査ではない。",
+    "locator": "「Most Indians are not vegetarians …」「Fewer than half of vegetarian Hindus …」と断食に関する節。菜食の定義は回答者に委ねている。",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S09",
+    "title": "在日インド高度人材に関する調査 報告書",
+    "publisher": "日本貿易振興機構（ジェトロ）",
+    "url": "https://www.jetro.go.jp/ext_images/_News/announcement/2020/80e57fc649984c55/indiatalentreport.pdf",
+    "published": "2020年、発表は9月18日",
+    "survey": "2020年7月14日〜8月14日",
+    "scope": "インド人材を採用している日系企業27社と在日インド高度人材56人へのオンライン調査。研究者・エンジニアなどの専門職が対象。聞き取りは日本企業13社・在日人材10人。",
+    "locator": "p.6（対象・方法）、pp.23–26（評価）、pp.39–40（採用・定着への提言）。冊子とPDFのページ番号は一致。",
+    "links": [
+      [
+        "発表・調査概要",
+        "https://www.jetro.go.jp/news/announcement/2020/80e57fc649984c55.html"
+      ]
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S10b",
+    "title": "コミュニケーション改善",
+    "publisher": "日本貿易振興機構（ジェトロ）・高度外国人材活躍推進ポータル",
+    "url": "https://www.jetro.go.jp/hrportal/forcompanies/active/communication.html",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "日本企業向けに経済産業省の動画教材と手引きの趣旨を紹介。双方向の学びを扱う紹介文を参照。",
+    "locator": "冒頭および「コミュニケーション改善に向けて」",
+    "links": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S11",
+    "title": "「春节——中国人庆祝传统新年的社会实践」列入人类非物质文化遗产代表作名录",
+    "publisher": "中国非物質文化遺産網（中国芸術研究院・中国非物質文化遺産保護センター）、新華社配信",
+    "url": "https://www.ihchina.cn/news_details/29429.html",
+    "published": "2024年12月5日",
+    "survey": null,
+    "scope": "伝統の新年と家族の団らんについての中国語記事。",
+    "locator": "本文第1〜3段落",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "zh-Hans"
+  },
+  {
+    "id": "S11c",
+    "title": "拜年贺年：传递祝福，增进人际温情",
+    "publisher": "中国非物質文化遺産網（中国芸術研究院・中国非物質文化遺産保護センター）",
+    "url": "https://www.ihchina.cn/special2025/details/29627.html",
+    "published": "2025年1月24日",
+    "survey": null,
+    "scope": "春節特集。親族や友人への挨拶とその変化。",
+    "locator": "冒頭、訪問から電話・メッセージまでの例",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "zh-Hans"
+  },
+  {
+    "id": "S11d",
+    "title": "春节食俗：品味美食，感受口彩寓意",
+    "publisher": "中国非物質文化遺産網（中国芸術研究院・中国非物質文化遺産保護センター）",
+    "url": "https://www.ihchina.cn/special2025/details/29628.html",
+    "published": "2025年1月24日",
+    "survey": null,
+    "scope": "春節特集。年越し料理に込める願いと地域の例。",
+    "locator": "第1〜3段落。全魚、年夜飯、広東の盆菜、四川の腊味",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "zh-Hans"
+  },
+  {
+    "id": "S12",
+    "title": "Fish Delicacies — Kerala Food",
+    "publisher": "ケーララ州政府観光局",
+    "url": "https://www.keralatourism.org/kerala-food/fish/",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "インド・ケーララ州の家庭から集めた魚料理の紹介。",
+    "locator": "ページ冒頭、Fish Moilee の例",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S13",
+    "title": "Diwali: A festival of lights and joy",
+    "publisher": "インド政府観光省・Incredible India",
+    "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/diwali",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "インドの祝祭案内。家々の飾りや贈り物の例。",
+    "locator": "Day Two、Day Four、Experience the heartfelt joy of celebrations",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S14",
+    "title": "Eid ul-Fitr: A celebration of community and renewal",
+    "publisher": "インド政府観光省・Incredible India",
+    "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-fitr",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "イスラム教の断食月明けの行事の例。",
+    "locator": "Feel the lively spirit of Eid、A celebration of renewal、Savour a ‘sweet’ festival",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S15",
+    "title": "Christmas: Let joy and wonder sparkle in every heart!",
+    "publisher": "インド政府観光省・Incredible India",
+    "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/christmas",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "インドのクリスマスと教会、家々の飾りの例。",
+    "locator": "クリスマスイブの礼拝、星やイルミネーションについての本文",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S16",
+    "title": "Historic City of Ahmadabad",
+    "publisher": "ユネスコ世界遺産センター",
+    "url": "https://whc.unesco.org/en/list/1551/",
+    "published": "2017年に世界遺産登録。解説ページの公表日は記載なし",
+    "survey": null,
+    "scope": "アーメダバード旧市街の歴史地区と住宅。",
+    "locator": "Brief synthesis、Criterion (v)",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S17",
+    "title": "Fort Kochi",
+    "publisher": "インド政府観光省・Incredible India",
+    "url": "https://www.incredibleindia.gov.in/en/kerala/kochi/fort-kochi",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "ケーララ州コーチの歴史地区と海辺の紹介。",
+    "locator": "Witness the tradition: Chinese fishing nets、A colonial legacy of history and architecture",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  },
+  {
+    "id": "S18",
+    "title": "うちの郷土料理　おやき 長野県",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/oyaki_nagano.html",
+    "published": "ページに公表日の記載なし",
+    "survey": null,
+    "scope": "長野県のおやきの作り方と地域ごとの例。",
+    "locator": "「歴史・由来・関連行事」「飲食方法」",
+    "links": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "S19",
+    "title": "Food vibrations: Asian spice sets lips trembling",
+    "publisher": "N. Hagura ほか／英国王立協会 Proceedings of the Royal Society B",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3779329/",
+    "published": "2013年・第280巻 第1770号（11月7日号）",
+    "survey": "実験の実施時期は論文に記載なし",
+    "scope": "花椒による感覚を調べた成人対象の知覚研究。ここでは香辛料の特徴だけを参照。",
+    "locator": "Abstract、1. Introduction、2. Material and methods の Participants",
+    "links": [],
+    "checked": "2026-12-30",
+    "titleLang": "en"
+  }
+]

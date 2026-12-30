@@ -1,0 +1,182 @@
+[
+  {
+    "id": "intro.dialogue",
+    "source": "S10b",
+    "where": "冒頭と「コミュニケーション改善に向けて」",
+    "point": "日本人社員と外国籍社員の双方が学び、職場で伝え方を見直す。"
+  },
+  {
+    "id": "china.regions",
+    "source": "S02",
+    "where": "p.30 冒頭",
+    "point": "気候・産物・食習慣の地域差、八大菜系とそのほかの地域料理。"
+  },
+  {
+    "id": "china.cooking",
+    "source": "S02",
+    "where": "p.30 四川・広東料理の項",
+    "point": "四川料理の多様な調味料と麻辣、麻婆豆腐。広東料理の素材選びと炒め物の火加減。"
+  },
+  {
+    "id": "spring.reunion",
+    "source": "S11",
+    "where": "本文第1〜3段落",
+    "point": "伝統の新年、家族の団らん、新年に寄せる願い。"
+  },
+  {
+    "id": "spring.food",
+    "source": "S11d",
+    "where": "本文第1〜3段落",
+    "point": "年夜飯、丸ごとの魚に託す願い、四川の腊腸や広東の盆菜の例。"
+  },
+  {
+    "id": "spring.greeting",
+    "source": "S11c",
+    "where": "冒頭〜第3段落",
+    "point": "親族や友人への拜年、訪問・電話・メッセージなどの方法。"
+  },
+  {
+    "id": "social.face",
+    "source": "S04",
+    "where": "「察する日本人、つながる中国人」と「トレーニングで伸びる対人スキル」",
+    "point": "相手の面子への配慮と、相手の長所を見つけて伝える練習。"
+  },
+  {
+    "id": "social.help",
+    "source": "S04",
+    "where": "「察する日本人、つながる中国人」",
+    "point": "友人を助けること、人とのつながり、食事の誘いへの返事に戸惑った著者の経験。"
+  },
+  {
+    "id": "social.practice",
+    "source": "S04",
+    "where": "「トレーニングで伸びる対人スキル」",
+    "point": "後天的に学べる表情・視線・距離・会話と、場面を考えて練習する方法。"
+  },
+  {
+    "id": "work.interview",
+    "source": "S05",
+    "where": "pp.85–86、94",
+    "point": "製造業で働く30人の質問票と面接。個々の意識・行動と理由。上司側の調査は今後の課題。"
+  },
+  {
+    "id": "work.opinion",
+    "source": "S05",
+    "where": "pp.91–92（7）指示への意見、pp.93–94 特に（4）",
+    "point": "方向の修正、意図の納得を求める声。効率や問題発生の回避は著者の考察。"
+  },
+  {
+    "id": "work.career",
+    "source": "S05",
+    "where": "pp.88–90、93–94（1）（2）",
+    "point": "年功に伴う経験を認める声、個人の能力や実績による評価を求める声と著者のキャリア支援の提案。"
+  },
+  {
+    "id": "india.languages",
+    "source": "S06",
+    "where": "p.2 (a)–(c)",
+    "point": "第8附則に列挙された22言語と具体例。"
+  },
+  {
+    "id": "pew.method",
+    "source": "S07",
+    "where": "方法付録、冒頭4段落",
+    "point": "2019–20年のインド在住成人に対する対面調査。対象、言語、宗教集団、実施範囲。"
+  },
+  {
+    "id": "pew.prayer",
+    "source": "S07b",
+    "where": "冒頭・家庭での実践・祈りの頻度",
+    "point": "家庭内の宗教的な場や象徴、礼拝施設への訪問、祈りの頻度の違い。"
+  },
+  {
+    "id": "pew.festivals",
+    "source": "S07c",
+    "where": "祝祭参加についての節",
+    "point": "祝う行事と宗教的な関わり。他の宗教と関係の深い行事にも参加する例。"
+  },
+  {
+    "id": "food.definition",
+    "source": "S08",
+    "where": "菜食の定義、肉を控える場合についての冒頭2節",
+    "point": "菜食の自己定義、特定の肉や特定の日、双方の制限。"
+  },
+  {
+    "id": "food.place",
+    "source": "S08",
+    "where": "地域差と菜食以外も扱う店で食べるかについての節",
+    "point": "宗教内でも地域差がある。食事の場所に関する回答の違い。"
+  },
+  {
+    "id": "kerala.fish",
+    "source": "S12",
+    "where": "冒頭",
+    "point": "ケーララ州内の家庭から集めた魚料理にフィッシュモイリーが登場。"
+  },
+  {
+    "id": "festivals.diwali",
+    "source": "S13",
+    "where": "Day Two、Day Four",
+    "point": "灯明や飾り、菓子を贈り合う例。"
+  },
+  {
+    "id": "festivals.eid",
+    "source": "S14",
+    "where": "Feel the lively spirit of Eid ほか",
+    "point": "ラマダン明けのイード・アルフィトルと挨拶、菓子。"
+  },
+  {
+    "id": "festivals.christmas",
+    "source": "S15",
+    "where": "クリスマスイブと街・家庭の装飾に関する段落",
+    "point": "クリスマス礼拝と星飾り。"
+  },
+  {
+    "id": "jetro.method",
+    "source": "S09",
+    "where": "発表「調査概要」、報告書 p.6",
+    "point": "2020年の在日専門職と日本企業へのオンライン調査、聞き取り。"
+  },
+  {
+    "id": "jetro.role",
+    "source": "S09",
+    "where": "pp.39–40",
+    "point": "採用時に業務内容・責任を明示し、入社後も期待を擦り合わせる提言。"
+  },
+  {
+    "id": "jetro.review",
+    "source": "S09",
+    "where": "pp.23、25–26",
+    "point": "評価の伝わり方と重視する評価指標についての企業側・人材側の回答の違い。制度の共有例。"
+  },
+  {
+    "id": "jetro.growth",
+    "source": "S09",
+    "where": "p.40",
+    "point": "評価のタイミングと日常の対話、本人の興味に沿った成長機会を設ける提言。"
+  },
+  {
+    "id": "gujarat.city",
+    "source": "S16",
+    "where": "Brief synthesis、Criterion (v)",
+    "point": "アーメダバード旧市街に見られる木造の住宅や木彫りの装飾。"
+  },
+  {
+    "id": "kerala.coast",
+    "source": "S17",
+    "where": "Witness the tradition: Chinese fishing nets、A colonial legacy of history and architecture",
+    "point": "海で上げ下げする大きな漁網。地区には歴史ある教会もある。"
+  },
+  {
+    "id": "nagano.oyaki",
+    "source": "S18",
+    "where": "「歴史・由来・関連行事」「飲食方法」",
+    "point": "粉を練って作った皮に旬の野菜などを包む長野の郷土料理。なすなど具にはさまざまな例がある。"
+  },
+  {
+    "id": "china.pepper",
+    "source": "S19",
+    "where": "Abstract、1. Introduction",
+    "point": "花椒（四川花椒）が舌や唇にぴりぴりしたしびれを感じさせること。"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "common",
+    "kind": "intro",
+    "name": "共通導入",
+    "order": 0,
+    "intro": "同じ職場で働く仲間と出会います。",
+    "people": [],
+    "chapters": [
+      "common-01"
+    ]
+  },
+  {
+    "id": "china",
+    "kind": "country",
+    "name": "中国編",
+    "order": 10,
+    "summary": "ふるさとの味や春節から、職場での信頼づくりまで。",
+    "intro": "成都で育った張さんと、広州で育った陳さん。二人の食卓や春節の過ごし方をのぞき、設計レビューや仕事の相談で大切にしていることを聞きます。",
+    "people": [
+      "yu",
+      "kai"
+    ],
+    "chapters": [
+      "china-01",
+      "china-02",
+      "china-03",
+      "china-04",
+      "china-05",
+      "china-06"
+    ],
+    "color": "red",
+    "art": "illustrations/china.webp",
+    "alt": "赤い灯籠が下がる中国の水辺の街並み"
+  },
+  {
+    "id": "india",
+    "kind": "country",
+    "name": "インド編",
+    "order": 20,
+    "summary": "家で話す言葉や祭りから、仕事の役割と成長まで。",
+    "intro": "アーメダバード出身のミーラさんと、コーチ出身のジョエルさん。家庭で話す言葉や大切な行事、プロジェクトで挑戦したいことを二人が語ります。",
+    "people": [
+      "meera",
+      "joel"
+    ],
+    "chapters": [
+      "india-01",
+      "india-02",
+      "india-03",
+      "india-04",
+      "india-05",
+      "india-06"
+    ],
+    "color": "teal",
+    "art": "illustrations/india.webp",
+    "alt": "白いドームと緑の木立のあるインドの風景"
+  }
+]

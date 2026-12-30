@@ -1,0 +1,141 @@
+{
+  "chapter": "china-06",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・半期の面談",
+      "scene": "陳が自分の設計の記録を持って佐伯と向き合う。",
+      "expression": "陳は緊張しつつも前向き。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "次は設計リーダーに挑戦したいです。昇進を目指すなら、何ができればいいですか？"
+        }
+      ],
+      "prompt": "In a small glass-walled meeting booth at a Japanese product development company. Kai in sage-green shirt with round spectacles at left talks earnestly toward Saeki in charcoal jacket, swept-back gray at right. An open design portfolio of mechanical sketches on table, fern, soft morning light. Medium profile two-shot, hands below table.",
+      "image": "comics/china-06/1.webp",
+      "alt": "陳が自分の設計の記録を持って佐伯と向き合う。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "面談室",
+      "scene": "佐伯が考え込み、陳の作った図面を眺める。",
+      "expression": "佐伯は迷い、陳は言葉を待つ。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "うーん。もう少し経験を積んでからかな。"
+        },
+        {
+          "by": "kai",
+          "text": "それは、あと何年という意味ですか？"
+        }
+      ],
+      "prompt": "Closer on Saeki, thoughtful hesitant older male manager with salt and pepper hair looks down to the left at a design folder. At bottom left blurred side of Kai’s glasses. Soft light from glass partition. Faces only.",
+      "image": "comics/china-06/2.webp",
+      "alt": "佐伯が考え込み、陳の作った図面を眺める。",
+      "status": "ready"
+    },
+    {
+      "number": 3,
+      "place": "陳の資料",
+      "scene": "陳の資料に、改良前と改良後の取り付け台が並ぶ。右側の台には同じ形のねじが二つ。",
+      "expression": "小さな設計変更に焦点。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "今期は、工具を替えずに済む取り付け台を設計しました。これはどう評価されますか？"
+        }
+      ],
+      "prompt": "Only paper engineering portfolio and prototypes on a clean desk. Precise perspective photographs side-by-side of older assembly jig and a simpler new aluminum fixture with two same-size fasteners on a blueprint. Small metal bracket and single screwdriver lying nearby, wordless, no text. No hands.",
+      "image": "comics/china-06/3.webp",
+      "alt": "陳の資料に、改良前と改良後の取り付け台が並ぶ。右側の台には同じ形のねじが二つ。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "前月・工場での試作",
+      "scene": "工場の作業着を着た陳が、組み立て担当者と取り付け台を見る。",
+      "expression": "二人とも納得した笑顔。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "作業する人に聞いて、ねじの種類をそろえたね。組み立てが楽になったと聞いたよ。"
+        }
+      ],
+      "prompt": "Flashback to bright quiet prototyping lab not active heavy machinery. Kai, round glasses and short black hair, wearing light sage-green work jacket now, beside a middle-aged Japanese factory woman colleague with short hair in navy technician jacket over light gray tee. Both smiling, looking down at completed silver electronic fixture on test bench in front of them. Chest-up, no raised hands. Shelving evenly spaced behind.",
+      "image": "comics/china-06/4.webp",
+      "alt": "工場の作業着を着た陳が、組み立て担当者と取り付け台を見る。",
+      "status": "ready"
+    },
+    {
+      "number": 5,
+      "place": "東京・面談室",
+      "scene": "佐伯が顔を上げ、陳の質問に答え直す。",
+      "expression": "佐伯の声に力がこもる。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "ごめん、年数の話じゃないんだ。次に見たいのは、ほかの人の案をまとめる力だよ。"
+        }
+      ],
+      "prompt": "In the quiet glass conference room. Close-up of Saeki looking up with a sincere, explanatory expression; silver-gray hair, charcoal jacket, pale blue shirt. Warm light reflects on part of his face, soft green plant outside, shoulder of Kai at left bottom edge. No arms visible.",
+      "image": "comics/china-06/5.webp",
+      "alt": "佐伯が顔を上げ、陳の質問に答え直す。",
+      "status": "ready"
+    },
+    {
+      "number": 6,
+      "place": "次の試作品の相談",
+      "scene": "陳が、通気口の位置が異なる二つの試作カバーを見比べている。",
+      "expression": "陳が具体的な役割を思いつく。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "では次のカバー設計で、工場と開発の案を比べて、僕が打ち合わせを進めてもいいですか？"
+        }
+      ],
+      "prompt": "Reverse closeup of Kai in green collared shirt and thin round glasses. He brightens with a concrete idea, slight smile, looking down at two pale silver plastic cover prototypes on a table. Candid, fine detailed adult face. No hands.",
+      "image": "comics/china-06/6.webp",
+      "alt": "陳が、通気口の位置が異なる二つの試作カバーを見比べている。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "面談の終わり",
+      "scene": "佐伯と陳がノートを開き、振り返る日を決める。",
+      "expression": "互いに納得してうなずく。",
+      "dialogue": [
+        {
+          "by": "saeki",
+          "text": "任せよう。来月、一緒に振り返ろう。昇進は、その記録も添えて審査会で検討するよ。"
+        },
+        {
+          "by": "kai",
+          "text": "決めた理由も、残しておきます。"
+        }
+      ],
+      "prompt": "Medium wide two-shot. Glass meeting room, Saeki in charcoal and Kai in green with spectacles smile in agreement on opposite sides of small wood table. Open notebook with blank sheets and pen lies on desk beside small silver prototype. Evening light. Natural seated posture, no gestures or hands.",
+      "image": "comics/china-06/7.webp",
+      "alt": "佐伯と陳がノートを開き、振り返る日を決める。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "翌月・設計会議",
+      "scene": "翌月、陳が進行役になり、青山と工場の担当者にボード上の二つの案を見せる。",
+      "expression": "陳は落ち着いて二人に問いかける。",
+      "dialogue": [
+        {
+          "by": "kai",
+          "text": "まず、組み立てるときと、修理するとき。どちらの案だと何が楽か、聞かせてください。"
+        }
+      ],
+      "prompt": "Closing scene. Kai in sage shirt and spectacles smiling confidently standing at the front behind the meeting table beside a board with two simple sketches of small instrument housings. In foreground backs of Mio with chestnut bob in blue jacket and a middle aged female technician with short hair in navy workwear seated facing him. Wider office angle. Arms down. Absolutely no writing.",
+      "image": "comics/china-06/8.webp",
+      "alt": "翌月、陳が進行役になり、青山と工場の担当者にボード上の二つの案を見せる。",
+      "status": "ready"
+    }
+  ]
+}

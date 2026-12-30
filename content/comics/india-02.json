@@ -1,0 +1,156 @@
+{
+  "chapter": "india-02",
+  "panels": [
+    {
+      "number": 1,
+      "place": "東京・朝の給湯室",
+      "scene": "始業前、青いカップの前でミーラが頬杖をついて笑い、隣のジョエルが話しかける。",
+      "expression": "ミーラもジョエルも穏やかな笑顔。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "ミーラさん、いつも朝が早いですね。"
+        },
+        {
+          "by": "meera",
+          "text": "家にいたころは、母に先を越されてましたよ。"
+        }
+      ],
+      "prompt": "Early morning office tea nook in Tokyo. Meera in marigold with braid at left and Joel in teal with short curly hair and beard at right converse near a kettle and two cups on counter. Soft sleepy smile Joel, Meera amused and peaceful. Pale blue morning light, tightly cropped at shoulders.",
+      "image": "comics/india-02/1.webp",
+      "alt": "始業前、青いカップの前でミーラが頬杖をついて笑い、隣のジョエルが話しかける。",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "place": "アーメダバード・実家の朝",
+      "scene": "朝の光が差し込む家の一角。花と小さな灯りの前で、ミーラの母が静かに手を合わせる。",
+      "expression": "朝の静けさと母の落ち着いた横顔。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "うちはヒンドゥー教です。朝、母が家でお祈りする間、私は台所でお茶の支度をしてました。"
+        }
+      ],
+      "prompt": "Memory of contemporary Gujarati family apartment at dawn. Profile of Meera’s 58 year old Indian mother with warm brown skin, gray black hair in a low bun, modest soft green cotton sari with burgundy border and small bindi. Eyes closed in quiet personal prayer in front of a small Hindu home worship shelf at left softly out of focus with marigold flowers and single small brass oil lamp. Restrained, respectful, no idols in focus. Face and shoulders only.",
+      "image": "comics/india-02/2.webp",
+      "alt": "朝の光が差し込む家の一角。花と小さな灯りの前で、ミーラの母が静かに手を合わせる。",
+      "status": "ready",
+      "evidence": [
+        "pew.prayer"
+      ]
+    },
+    {
+      "number": 3,
+      "place": "実家の台所",
+      "scene": "湯気の立つ小鍋の前に、青と黄色のカップ。傍らにしょうがと砂糖が置いてある。",
+      "expression": "柔らかな朝の光。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "母の分は甘く。自分の分は、しょうがを多めに。"
+        },
+        {
+          "by": "joel",
+          "text": "並べても見分けがつかなさそう。"
+        }
+      ],
+      "prompt": "Close-up only: softly steaming Indian milk tea in two distinct blue and yellow mugs side by side by a stainless steel saucepan on an Ahmedabad home kitchen counter. Fresh ginger and sugar dish, morning window sun and crosshatched shadow. No people or hands.",
+      "image": "comics/india-02/3.webp",
+      "alt": "湯気の立つ小鍋の前に、青と黄色のカップ。傍らにしょうがと砂糖が置いてある。",
+      "status": "ready"
+    },
+    {
+      "number": 4,
+      "place": "東京・休憩室",
+      "scene": "ミーラが笑い、ジョエルも家での習慣を思い出す。",
+      "expression": "二人に笑みがこぼれる。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "ええ。だからカップの色を変えました。"
+        },
+        {
+          "by": "joel",
+          "text": "うちの朝は、日曜だけちょっと違いました。"
+        }
+      ],
+      "prompt": "Back in Japanese office tea room, close view. Meera golden top at left laughing toward Joel, friendly curly-haired man with short beard in teal at right smiling back in recognition. Bright plants and kettle on shelves. Frame only their faces and shoulders.",
+      "image": "comics/india-02/4.webp",
+      "alt": "ミーラが笑い、ジョエルも家での習慣を思い出す。",
+      "status": "ready"
+    },
+    {
+      "number": 5,
+      "place": "コーチ・日曜日の記憶",
+      "scene": "ジョエルと父が、白い教会のある道を歩く。",
+      "expression": "穏やかな朝、父子で話す。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "僕はキリスト教の家庭で育ちました。日曜は父と教会まで歩くのが好きで。"
+        }
+      ],
+      "prompt": "Peaceful environmental scene in Kerala. Joel in teal shirt and his father, a 65 year old Indian man with graying curly hair, gray mustache, cream shirt seen from behind walking side by side toward a small white old church with simple crosses on its front in Fort Kochi. Coconut palms and quiet residential lane, warm morning light. Long shot.",
+      "image": "comics/india-02/5.webp",
+      "alt": "ジョエルと父が、白い教会のある道を歩く。",
+      "status": "ready",
+      "evidence": [
+        "kerala.coast"
+      ]
+    },
+    {
+      "number": 6,
+      "place": "教会からの帰り道",
+      "scene": "ジョエルと父が店先で立ち止まり、焼き立てのパンをのぞき込んで笑う。",
+      "expression": "父子はよく似た笑顔。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "帰りはあのパン屋に寄ろうって。それが楽しみで早起きした日もあったな。"
+        }
+      ],
+      "prompt": "Close side shot of Joel with his older father in cream and prominent gray mustache both smiling heartily, seen across glass bakery display filled with soft breads and buns, a little Kerala neighborhood bakery, tropical plants. Heads and shoulders only. No signage.",
+      "image": "comics/india-02/6.webp",
+      "alt": "ジョエルと父が店先で立ち止まり、焼き立てのパンをのぞき込んで笑う。",
+      "status": "ready"
+    },
+    {
+      "number": 7,
+      "place": "東京・始業前",
+      "scene": "ミーラが窓の向こうを見ながら、今の暮らしについて話す。",
+      "expression": "ミーラは静かに思い返す。",
+      "dialogue": [
+        {
+          "by": "meera",
+          "text": "私は今も家でお祈りします。母と同じ時間にはなかなか起きられませんけど。"
+        }
+      ],
+      "prompt": "Cinematic close solo portrait of reflective Meera, shoulder braid, gold hoops and marigold blouse, relaxed open smile as she turns her gaze toward bright window in Tokyo office lounge. Small plant and blue sky, shoulders and face only.",
+      "image": "comics/india-02/7.webp",
+      "alt": "ミーラが窓の向こうを見ながら、今の暮らしについて話す。",
+      "status": "ready"
+    },
+    {
+      "number": 8,
+      "place": "給湯室のテーブル",
+      "scene": "同じ花柄の青いカップと黄色いカップ。二人は湯気の向こうで顔を見合わせて笑う。",
+      "expression": "ジョエルは照れた笑い。",
+      "dialogue": [
+        {
+          "by": "joel",
+          "text": "僕も今は、教会に行けるのは時々です。"
+        },
+        {
+          "by": "meera",
+          "text": "パン屋さんの話を聞いたら、お茶だけじゃ足りなくなってきました。"
+        }
+      ],
+      "prompt": "Tokyo office kitchenette. Medium composition, two distinct steaming tea mugs in foreground, one yellow one blue. Joel in teal on left laughs softly meeting Meera’s eyes, Meera in gold on right grins, faces lit by first morning sunlight. No visible hands or arms in foreground.",
+      "image": "comics/india-02/8.webp",
+      "alt": "同じ花柄の青いカップと黄色いカップ。二人は湯気の向こうで顔を見合わせて笑う。",
+      "status": "ready",
+      "revision": "docs/art/review-india.txt (top left)"
+    }
+  ]
+}
