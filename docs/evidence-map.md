@@ -6,7 +6,7 @@
 
 ## 共通導入　同僚の背景を知るところから
 
-[本文　common-01](<../content/chapters/common-01.json>)　476字（背景解説の本文）
+[本文　common-01](<../content/chapters/common-01.json>)　495字（背景解説の本文）
 
 | 小見出し・場面 | 出典・根拠ID | 参照箇所 | 資料で確かめた内容 |
 | --- | --- | --- | --- |

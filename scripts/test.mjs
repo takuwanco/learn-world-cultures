@@ -24,14 +24,28 @@ for (const base of ['', '/', '/learn-world-cultures/']) {
   const html = pages(data, base)
   checkLinks(html, assets, base)
   const prefix = base || '../'
-  for (const [i, c] of data.chapters.entries()) {
+  for (const c of data.chapters) {
+    const siblings = data.forCourse(c.course)
+    const i = siblings.indexOf(c)
     const page = html.get(route.chapter(c.id))
     for (const [rel, neighbor] of [
-      ['prev', data.chapters[i - 1]],
-      ['next', data.chapters[i + 1]],
+      ['prev', siblings[i - 1]],
+      ['next', siblings[i + 1]],
     ]) {
       const target = page.match(new RegExp('rel="' + rel + '" href="([^"]+)"'))?.[1]
-      assert.equal(target, neighbor ? prefix + route.chapter(neighbor.id) : undefined, c.id + ' ' + rel)
+      assert.equal(
+        target,
+        neighbor ? prefix + route.chapter(neighbor.id) : undefined,
+        c.id + ' ' + rel
+      )
+    }
+    const paging = page.match(/<nav class="paging"[^>]*>(.*?)<\/nav>/s)[1]
+    if (c === data.intro || i === siblings.length - 1) {
+      assert(paging.includes('href="' + prefix + route.countries + '"'), c.id)
+    }
+    if (!i) {
+      const first = c === data.intro ? route.themes : route.course(c.course)
+      assert(paging.includes('href="' + prefix + first + '"'), c.id)
     }
     for (const id of c.themes) {
       assert(
@@ -41,10 +55,72 @@ for (const base of ['', '/', '/learn-world-cultures/']) {
     }
     const country = data.course(c.course)
     if (country.kind === 'country') {
-      assert(html.get(route.course(country.id)).includes('href="' + prefix + route.chapter(c.id) + '"'))
+      assert(
+        html.get(route.course(country.id)).includes('href="' + prefix + route.chapter(c.id) + '"')
+      )
+    }
+  }
+  const root = new URL(base || '/test-subfolder/', 'https://local.invalid')
+  const targets = (file, markup, pattern) =>
+    Array.from(markup.matchAll(pattern), m => new URL(m[1], new URL(file, root)).href)
+  const courses = data.countries.map(c => new URL(route.course(c.id), root).href)
+  for (const file of [route.home, route.countries]) {
+    assert.deepEqual(
+      targets(file, html.get(file), /href="([^"]*countries\/[^"]+\.html)"/g),
+      courses,
+      file
+    )
+  }
+  const cast = html.get(route.about)
+  for (const p of data.people)
+    assert.equal(cast.split('assets/' + p.portrait + '"').length, 2, p.id)
+  const countries = [null, ...data.countries]
+  const themes = [null, ...data.themes]
+  for (const country of countries) {
+    for (const theme of themes) {
+      const file = route.browse(theme?.id, country?.id)
+      const chapters = data.chapters.filter(
+        c => (!country || c.course === country.id) && (!theme || c.themes.includes(theme.id))
+      )
+      assert.equal(html.has(file), chapters.length > 0, file)
+      if (!chapters.length) continue
+      const page = html.get(file)
+      for (const [name, options] of [
+        ['filters', themes.map(t => route.browse(t?.id, country?.id))],
+        ['country-filters', countries.map(c => route.browse(theme?.id, c?.id))],
+      ]) {
+        const nav = page.match(
+          new RegExp('<nav class="' + name + '[^"]*"[^>]*>(.*?)</nav>', 's')
+        )[1]
+        assert.deepEqual(
+          targets(file, nav, /href="([^"]+)"/g),
+          options.filter(path => html.has(path)).map(path => new URL(path, root).href),
+          file + ' ' + name
+        )
+        assert.deepEqual(
+          targets(file, nav, /href="([^"]+)" aria-current="page"/g),
+          [new URL(file, root).href],
+          file + ' ' + name
+        )
+      }
+      assert.equal(page.includes('class="reset-filters"'), !!(country || theme), file)
+      assert(page.includes('全' + chapters.length + '章'), file)
+      assert.deepEqual(
+        targets(file, page, /class="chapter-link [^"]+" href="([^"]+)"/g),
+        chapters.map(c => new URL(route.chapter(c.id), root).href),
+        file
+      )
     }
   }
   for (const [name, markup] of html) {
+    const menu = markup.match(/<nav aria-label="メインメニュー">(.*?)<\/nav>/s)[1]
+    assert.deepEqual(
+      targets(name, menu, /href="([^"]+)"/g),
+      [route.home, route.countries, route.themes, route.about + '#people', route.about].map(
+        path => new URL(path, root).href
+      ),
+      name
+    )
     for (const [, href] of markup.matchAll(/href="(https:\/\/[^"]+)"/g)) {
       assert(urls.has(href.replaceAll('&amp;', '&')), name + ' 未登録のリンク ' + href)
     }

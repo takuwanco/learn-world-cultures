@@ -36,22 +36,37 @@ export function chapterPage(data, c, base) {
     data,
     route.chapter(c.id),
     base,
-    c.course
+    isIntro ? 'home' : 'countries'
   )
   const panels = data.comic(c.id).panels
-  const index = data.chapters.indexOf(c)
   const chapterTitle = badge(data, c)
-  const chaptersAround = [-1, 1]
-    .map(step => {
-      const other = data.chapters[index + step]
-      if (!other) return `<a class="end" href="${url(route.home)}">${icon('book')}トップに戻る</a>`
-      return `<a rel="${step < 0 ? 'prev' : 'next'}" href="${url(route.chapter(other.id))}">
-      ${step < 0 ? icon('left') : ''}
-      <span><small>${step < 0 ? '前の章' : '次の章'}　${badge(data, other)}</small><strong>${esc(other.title)}</strong></span>
-      ${step > 0 ? icon('arrow') : ''}</a>`
-    })
-    .join('')
-  const line = ({ by, text }) => `<p><b>${esc(data.speaker(c.id, by))}</b><span>${esc(text)}</span></p>`
+  const chapters = data.forCourse(c.course)
+  const index = chapters.indexOf(c)
+  const contents = route.course(course.id)
+  const countryIndex = `<a class="end" href="${url(route.countries)}">${icon('globe')}国から探す</a>`
+  const neighbor = (other, rel) => {
+    const prev = rel === 'prev'
+    return `<a rel="${rel}" href="${url(route.chapter(other.id))}">
+      ${prev ? icon('left') : ''}
+      <span><small>${prev ? '前の章' : '次の章'}　${badge(data, other)}</small><strong>${esc(other.title)}</strong></span>
+      ${prev ? '' : icon('arrow')}</a>`
+  }
+  const paging = isIntro
+    ? countryIndex + `<a class="end" href="${url(route.themes)}">${icon('grid')}テーマから探す</a>`
+    : (index > 0
+        ? neighbor(chapters[index - 1], 'prev')
+        : `<a class="end" href="${url(contents)}">${icon('list')}${esc(course.name)}の目次へ</a>`) +
+      (index + 1 < chapters.length
+        ? neighbor(chapters[index + 1], 'next')
+        : `<a class="end" href="${url(route.countries)}">ほかの国を探す${icon('arrow')}</a>`)
+  const returns = isIntro
+    ? ''
+    : `<nav class="return" aria-label="目次への移動">
+        ${index > 0 ? `<a href="${url(contents)}">${icon('list')}${esc(course.name)}の目次へ</a>` : ''}
+        <a href="${url(route.browse(null, course.id))}">${icon('grid')}${esc(course.name)}のテーマ一覧へ</a>
+      </nav>`
+  const line = ({ by, text }) =>
+    `<p><b>${esc(data.speaker(c.id, by))}</b><span>${esc(text)}</span></p>`
   const panel = p => `<li class="panel">
     <div class="frame">
     ${p.status === 'ready' ? image(p.image, p.alt, 756, 504, p.number <= 2 ? 'eager' : 'lazy') : `<p>作画準備中　${esc(p.scene)}</p>`}
@@ -69,7 +84,7 @@ export function chapterPage(data, c, base) {
     c.title,
     c.summary,
     `<article class="wrap reader ${paint(course)}">
-    ${crumb(isIntro ? [[course.name]] : [[course.name, route.course(course.id)], [numberLabel(data, c)]])}
+    ${crumb(isIntro ? [[course.name]] : [['国から探す', route.countries], [course.name, contents], [numberLabel(data, c)]])}
     <header class="reader-head">
       <div class="eyebrow"><strong>${chapterTitle}</strong>${c.themes
         .map(data.theme)
@@ -106,15 +121,8 @@ export function chapterPage(data, c, base) {
       <section id="sources">${sectionTitle('book', '参考資料')}<p class="small">登場人物や会話、職場の事例は教材のための創作です。資料中の発言の引用ではありません。</p>
       <ul class="references">${references(data, c)}</ul></section>
     </div>
-    <nav class="paging" aria-label="前後の章">${chaptersAround}</nav>
-    <nav class="return" aria-label="目次への移動">${
-      isIntro
-        ? data.countries
-            .map(k => `<a href="${url(route.course(k.id))}">${esc(k.name)}の目次へ</a>`)
-            .join('')
-        : `<a href="${url(route.course(course.id))}">${icon('list')}${esc(course.name)}の目次へ</a>`
-    }
-      <a href="${url(route.themes)}">${icon('grid')}テーマ一覧へ</a></nav>
+    <nav class="paging" aria-label="${isIntro ? '読みたい章を探す' : '前後の章'}">${paging}</nav>
+    ${returns}
   </article>`,
     'chapter'
   )
